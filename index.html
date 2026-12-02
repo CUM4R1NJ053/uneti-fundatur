@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FUNDATUR SOCIAL • UNETI | Plataforma de Gestión Tecnológica y Diagnóstico</title>
   <meta name="description"
-    content="Plataforma de Diagnóstico Tecnológico, Auditoría de Parque Informático (40 Equipos), Mesa de Ayuda GLPI/RustDesk y Proyecto Socio Tecnológico de FUNDATUR SOCIAL en alianza con UNETI." />
+    content="Plataforma de Diagnóstico Tecnológico, Auditoría de Parque Informático (40 Equipos), Mesa de Ayuda Sistema de Tickets/RustDesk y Proyecto Socio Tecnológico de FUNDATUR SOCIAL en alianza con UNETI." />
   <meta name="theme-color" content="#0A3D4A" />
 
 
@@ -122,9 +122,9 @@
 
         <button type="button" onclick="window.navManager.switchSection('soporte-glpi')" data-section="soporte-glpi"
           class="nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium"
-          title="Ver Flujo de Mesa de Ayuda GLPI y Soporte Remoto RustDesk">
+          title="Ver Flujo de Mesa de Ayuda y Soporte Remoto RustDesk">
           <i class="fa-solid fa-headset text-xs text-teal-400"></i>
-          <span>Mesa de Ayuda (GLPI)</span>
+          <span>Mesa de Ayuda</span>
         </button>
 
         <button type="button" onclick="window.navManager.switchSection('habilidades-blandas')"
@@ -142,12 +142,6 @@
           <span>Fases Académicas</span>
         </button>
 
-        <button type="button" onclick="window.navManager.switchSection('equipo')" data-section="equipo"
-          class="hidden nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium"
-          title="Ver Equipo de Investigadores y Jurado Académico">
-          <i class="fa-solid fa-users text-xs text-rose-400"></i>
-          <span>Equipo UNETI</span>
-        </button>
       </nav>
 
 
@@ -200,11 +194,6 @@
       <i class="fa-solid fa-graduation-cap text-[11px] text-teal-300"></i>
       <span>Fases UNETI</span>
     </button>
-    <button type="button" onclick="window.navManager.switchSection('equipo')" data-section="equipo"
-      class="hidden nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
-      <i class="fa-solid fa-users text-[11px] text-rose-400"></i>
-      <span>Equipo</span>
-    </button>
   </div>
 
   <!-- Hero -->
@@ -234,7 +223,7 @@
               </span>
               <span
                 class="px-3 py-1 rounded-full bg-amber-950/80 backdrop-blur-md text-amber-200 border border-amber-400/40 font-semibold text-xs flex items-center gap-1.5">
-                <i class="fa-solid fa-headset text-amber-300"></i> Mesa de Ayuda GLPI & RustDesk
+                <i class="fa-solid fa-headset text-amber-300"></i> Mesa de Ayuda y Soporte Remoto
               </span>
             </div>
             <p
@@ -489,6 +478,17 @@
         </div>
       </div>
 
+      <!-- Filtros de Destino -->
+      <div id="filtros-destinos" class="glass-panel p-5 rounded-2xl border border-teal-500/30 mb-8 space-y-4">
+        <h3 class="text-white font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-filter text-amber-300"></i>Filtrar Destinos Turísticos</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div><label for="filtro-region" class="block text-slate-300 text-xs font-semibold mb-1">Región</label><select id="filtro-region" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400"><option value="all">Todas las regiones</option><option value="costa">Costa</option><option value="montana">Montaña</option><option value="selva">Selva</option></select></div>
+          <div><label for="filtro-precio" class="block text-slate-300 text-xs font-semibold mb-1">Rango de Precio</label><select id="filtro-precio" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400"><option value="all">Todos los precios</option><option value="economico">Económico</option><option value="moderado">Moderado</option><option value="premium">Premium</option></select></div>
+          <div class="flex items-center pt-5"><label class="inline-flex items-center gap-2 cursor-pointer text-xs text-slate-300 font-semibold"><input type="checkbox" id="filtro-accesible" class="w-4 h-4 rounded bg-slate-900 border-teal-800 text-teal-500"><span>Turismo Accesible</span></label></div>
+        </div>
+        <p id="filtro-resultado-txt" class="text-xs text-teal-300 font-medium">Mostrando todos los destinos (4 activos)</p>
+      </div>
+
       <!-- Zonas de Viaje (Destinos Turísticos) -->
       <div class="mt-12 mb-10">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
@@ -683,45 +683,6 @@
             </div>
           </article>
         </div>
-      </div>
-
-      <!-- Filtros de Destino -->
-      <div id="filtros-destinos" class="glass-panel p-5 rounded-2xl border border-teal-500/30 mb-8 space-y-4">
-        <h3 class="text-white font-bold text-lg flex items-center gap-2">
-          <i class="fa-solid fa-filter text-amber-300"></i>
-          Filtrar Destinos Turísticos
-        </h3>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div>
-            <label for="filtro-region" class="block text-slate-300 text-xs font-semibold mb-1">Región</label>
-            <select id="filtro-region"
-              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400">
-              <option value="all">Todas las regiones</option>
-              <option value="costa">Costa</option>
-              <option value="montana">Montaña</option>
-              <option value="selva">Selva</option>
-            </select>
-          </div>
-          <div>
-            <label for="filtro-precio" class="block text-slate-300 text-xs font-semibold mb-1">Rango de Precio</label>
-            <select id="filtro-precio"
-              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400">
-              <option value="all">Todos los precios</option>
-              <option value="economico">Económico</option>
-              <option value="moderado">Moderado</option>
-              <option value="premium">Premium</option>
-            </select>
-          </div>
-          <div class="flex items-center pt-5">
-            <label class="inline-flex items-center gap-2 cursor-pointer text-xs text-slate-300 font-semibold">
-              <input type="checkbox" id="filtro-accesible"
-                class="w-4 h-4 rounded bg-slate-900 border-teal-800 text-teal-500 focus:ring-teal-400">
-              <span>Turismo Accesible</span>
-            </label>
-          </div>
-        </div>
-        <p id="filtro-resultado-txt" class="text-xs text-teal-300 font-medium">Mostrando todos los destinos (4 activos)
-        </p>
       </div>
 
       <!-- Cotizador de Paquetes -->
@@ -1061,7 +1022,7 @@
 
             <p id="project-title"
               class="text-base sm:text-xl text-slate-200 font-medium max-w-3xl mx-auto leading-relaxed">
-              Auditoría del Parque Informático, Implementación de Mesa de Ayuda GLPI / RustDesk y Plan de Reemplazo
+              Auditoría del Parque Informático, Implementación de Mesa de Ayuda y Soporte Remoto RustDesk y Plan de Reemplazo
               Tecnológico en 4 Sedes
             </p>
 
@@ -1085,7 +1046,7 @@
               </div>
 
               <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
-                <span class="block text-2xl sm:text-3xl font-extrabold text-orange-300">GLPI/Rust</span>
+                <span class="block text-2xl sm:text-3xl font-extrabold text-orange-300">Tickets/Rust</span>
                 <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Soporte TI
                   Central</span>
               </div>
@@ -1635,6 +1596,15 @@
         </div>
       </div>
 
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10" aria-label="Competencias humanas adicionales">
+        <div class="glass-panel rounded-2xl p-5 border border-slate-800/80 space-y-2.5"><div class="w-10 h-10 rounded-xl bg-blue-500/15 text-blue-300 flex items-center justify-center text-lg"><i class="fa-solid fa-hourglass-half"></i></div><h3 class="text-white font-bold text-sm">7. Paciencia Profesional</h3><p class="text-slate-400 text-xs leading-relaxed">Mantener una actitud serena y explicar cada procedimiento sin presionar al usuario.</p></div>
+        <div class="glass-panel rounded-2xl p-5 border border-slate-800/80 space-y-2.5"><div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-300 flex items-center justify-center text-lg"><i class="fa-solid fa-arrows-spin"></i></div><h3 class="text-white font-bold text-sm">8. Adaptabilidad</h3><p class="text-slate-400 text-xs leading-relaxed">Ajustar el lenguaje, la prioridad y el método según el contexto y la urgencia.</p></div>
+        <div class="glass-panel rounded-2xl p-5 border border-slate-800/80 space-y-2.5"><div class="w-10 h-10 rounded-xl bg-yellow-500/15 text-yellow-300 flex items-center justify-center text-lg"><i class="fa-solid fa-lightbulb"></i></div><h3 class="text-white font-bold text-sm">9. Pensamiento Crítico</h3><p class="text-slate-400 text-xs leading-relaxed">Analizar síntomas, descartar hipótesis y fundamentar cada decisión de diagnóstico.</p></div>
+        <div class="glass-panel rounded-2xl p-5 border border-slate-800/80 space-y-2.5"><div class="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-300 flex items-center justify-center text-lg"><i class="fa-solid fa-users"></i></div><h3 class="text-white font-bold text-sm">10. Trabajo en Equipo</h3><p class="text-slate-400 text-xs leading-relaxed">Coordinar técnicos, áreas y sedes con responsabilidades claras y apoyo mutuo.</p></div>
+        <div class="glass-panel rounded-2xl p-5 border border-slate-800/80 space-y-2.5"><div class="w-10 h-10 rounded-xl bg-slate-700 text-slate-200 flex items-center justify-center text-lg"><i class="fa-solid fa-fingerprint"></i></div><h3 class="text-white font-bold text-sm">11. Ética y Confidencialidad</h3><p class="text-slate-400 text-xs leading-relaxed">Proteger datos, credenciales y documentos sensibles durante todo el soporte.</p></div>
+        <div class="glass-panel rounded-2xl p-5 border border-slate-800/80 space-y-2.5"><div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-400 flex items-center justify-center text-lg"><i class="fa-solid fa-user-check"></i></div><h3 class="text-white font-bold text-sm">12. Orientación al Usuario</h3><p class="text-slate-400 text-xs leading-relaxed">Confirmar la satisfacción, explicar medidas preventivas y cerrar con comunicación clara.</p></div>
+      </div>
+
       <!-- Protocolo Paso a Paso de Atención al Usuario -->
       <div class="glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800/80 mb-10">
         <h3 class="text-lg font-bold text-white mb-5 flex items-center gap-2">
@@ -1680,7 +1650,7 @@
             <h4 class="font-bold text-white">Cierre y Confirmación</h4>
             <p class="text-slate-400 text-[11px] leading-relaxed">
               Verificar con el usuario que el servicio o equipo funciona correctamente antes de cerrar el ticket en
-              GLPI.
+              el sistema de tickets.
             </p>
           </div>
         </div>
@@ -1742,7 +1712,7 @@
               <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;No sé cuándo
                 estará listo.&rdquo;</div>
               <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;En 30
-                minutos te doy un avance por GLPI o llamada.&rdquo;</div>
+                minutos te doy un avance por el sistema o llamada.&rdquo;</div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-3 rounded-xl bg-slate-900/70 border border-slate-800">
               <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Hiciste algo
@@ -1806,6 +1776,20 @@
               y soporte remoto seguro.
             </p>
           </div>
+        </div>
+      </div>
+
+      <div class="glass-panel rounded-2xl p-6 border border-cyan-500/30 bg-cyan-950/10 mb-10">
+        <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2"><i class="fa-solid fa-screwdriver-wrench text-cyan-400"></i><span>Competencias Técnicas Adicionales</span></h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 text-xs">
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Diagnóstico por Síntomas</h4><p class="text-slate-400 text-[11px] leading-relaxed">Recolectar evidencias, reproducir fallas y descartar hipótesis de forma sistemática.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Reparación de Hardware</h4><p class="text-slate-400 text-[11px] leading-relaxed">Intervenir componentes con herramientas adecuadas y validar el equipo después.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Migración a SSD</h4><p class="text-slate-400 text-[11px] leading-relaxed">Clonar datos, sustituir discos mecánicos y verificar integridad y arranque.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Diagnóstico de Fuente</h4><p class="text-slate-400 text-[11px] leading-relaxed">Medir voltajes, probar carga y descartar fallas de alimentación y cables.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Diagnóstico de Tarjeta Madre</h4><p class="text-slate-400 text-[11px] leading-relaxed">Detectar cortos, condensadores, BIOS y puertos defectuosos.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Reinstalación de Sistemas</h4><p class="text-slate-400 text-[11px] leading-relaxed">Instalar sistemas limpios, controladores y actualizaciones críticas.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Solución de Redes</h4><p class="text-slate-400 text-[11px] leading-relaxed">Diagnosticar DHCP, DNS, cableado, Wi-Fi y conectividad local.</p></div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2"><h4 class="font-bold text-white">Seguridad y Recuperación</h4><p class="text-slate-400 text-[11px] leading-relaxed">Aplicar respaldos, actualizaciones, cifrado y recuperación segura.</p></div>
         </div>
       </div>
 
@@ -1955,7 +1939,8 @@
       </div>
     </section>
 
-    <!-- Equipo y jurado -->
+    <!-- Sección Equipo eliminada: la información se presenta únicamente en el pie de página -->
+    <!--
     <section id="equipo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800/60 hidden">
       <div class="text-center max-w-2xl mx-auto mb-10">
         <span
@@ -1976,7 +1961,7 @@
           <div>
             <span class="text-[10px] font-bold uppercase tracking-wider text-teal-300">Talento Técnico</span>
             <h4 class="text-white font-bold text-sm mt-0.5">Autores & Soporte Operativo TI</h4>
-            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Gestión de arquitectura, mesa de ayuda GLPI y
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Gestión de arquitectura, mesa de ayuda y
               asistencia remota en 4 sedes.</p>
           </div>
         </div>
@@ -2067,6 +2052,7 @@
 
       </div>
     </section>
+    -->
 
   </main>
 

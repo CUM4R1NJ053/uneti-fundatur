@@ -608,7 +608,7 @@ export const INVENTORY_DATA = [
     "storage": "SSD 512 GB NVMe",
     "status": "Sin fallas",
     "failureType": "Ninguna",
-    "diagnostics": "Gestión financiera regional estable y comunicada vía GLPI/RustDesk.",
+    "diagnostics": "Gestión financiera regional estable y comunicada vía Sistema de Tickets/RustDesk.",
     "priority": "Normal",
     "userAssigned": "Administrador PLC",
     "lastReview": "2024-11-14"
@@ -698,7 +698,7 @@ export const INVENTORY_DATA = [
     "storage": "HDD 500 GB mecánico",
     "status": "Con falla",
     "failureType": "Software",
-    "diagnostics": "Modificación no autorizada de drivers de red. Pérdida intermitente de conectividad GLPI.",
+    "diagnostics": "Modificación no autorizada de drivers de red. Pérdida intermitente de conectividad del sistema de soporte.",
     "priority": "Media",
     "userAssigned": "Asistente PLC",
     "lastReview": "2024-11-08"

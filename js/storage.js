@@ -18,7 +18,7 @@ export const INITIAL_TEAM = {
       id: "std-2",
       name: "Técnico en Informática (Soporte Operativo)",
       cedula: "V-29.890.456",
-      role: "Soporte Operativo Nivel 1 • GLPI & RustDesk Remoto",
+      role: "Soporte Operativo Nivel 1 • Sistema de Tickets & RustDesk Remoto",
       email: "soporte.ti@fundatur.gob.ve",
       phone: "+58 414-5550202"
     }
@@ -126,25 +126,25 @@ export const INITIAL_SESSIONS = [
     week: "Semanas 8 - 11",
     status: "Completado",
     statusColor: "sky",
-    title: "Despliegue de Mesa de Ayuda GLPI y Soporte Remoto RustDesk",
+    title: "Despliegue de Mesa de Ayuda Sistema de Tickets y Soporte Remoto RustDesk",
     date: "Diciembre 2024 - Enero 2025",
-    summary: "Puesta en marcha de GLPI para gestión centralizada de tickets e inventario de hardware/software, junto con RustDesk para asistencia remota en tiempo real hacia las sucursales del interior.",
+    summary: "Puesta en marcha de un sistema de tickets para gestión centralizada de requerimientos e inventario de hardware/software, junto con RustDesk para asistencia remota en tiempo real hacia las sucursales del interior.",
     objectives: [
-      "Instalar y configurar la instancia de GLPI adaptada a la nomenclatura de equipos FND-01 al FND-40.",
+      "Configurar el sistema de tickets adaptado a la nomenclatura de equipos FND-01 al FND-40.",
       "Configurar el servidor y clientes de RustDesk para soporte remoto directo hacia Maracay, Maracaibo y Puerto La Cruz.",
       "Validar el flujo de soporte técnico operado por solo 2 personas (Ingeniero en Sistemas y Técnico en Informática)."
     ],
     resources: [
       {
         id: "res-3-1",
-        title: "Video Demostrativo del Sistema de Tickets GLPI y RustDesk",
+        title: "Video Demostrativo del Sistema de Tickets y RustDesk",
         type: "video",
         driveUrl: "https://drive.google.com/file/d/1vC_EX_VIDEO_INSTALACION_CAMPO/view?usp=sharing",
         description: "Simulación de resolución de falla remota en la sucursal Maracaibo mediante enlace RustDesk desde Caracas."
       },
       {
         id: "res-3-2",
-        title: "Manual Técnico de Administración de GLPI e Inventario",
+        title: "Manual Técnico de Administración del Sistema de Tickets e Inventario",
         type: "pdf",
         driveUrl: "https://drive.google.com/file/d/1vC_EX_MANUAL_TECNICO_RED/view?usp=sharing",
         description: "Guía de configuración para categorías de tickets, prioridades y ciclo de vida de incidencias."

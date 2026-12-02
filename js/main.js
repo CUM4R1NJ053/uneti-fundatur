@@ -15,7 +15,7 @@ const CONFIG = {
     subject: "Diagnóstico Tecnológico e Infraestructura de TI • Proyecto Socio Tecnológico",
     trayecto: "PNF en Ingeniería en Informática",
     academicPeriod: "Periodo Académico 2026-2027",
-    projectTitle: "Auditoría del Parque Informático, Implementación de Mesa de Ayuda GLPI / RustDesk y Plan de Reemplazo Tecnológico en 4 Sedes",
+    projectTitle: "Auditoría del Parque Informático, Implementación de Mesa de Ayuda Sistema de Tickets / RustDesk y Plan de Reemplazo Tecnológico en 4 Sedes",
     authors: [
       { name: "Estudiante 1 / Investigador", role: "Jefe de Área TI (Ing. en Sistemas) / Plataforma Web" },
       { name: "Estudiante 2 / Investigador", role: "Soporte Operativo (Técnico en Informática) / Levantamiento de Campo" }
@@ -142,7 +142,7 @@ const INITIAL_TEAM = {
       id: "std-2",
       name: "Técnico en Informática (Soporte Operativo)",
       cedula: "V-29.890.456",
-      role: "Soporte Operativo Nivel 1 • GLPI & RustDesk Remoto",
+      role: "Soporte Operativo Nivel 1 • Sistema de Tickets & RustDesk Remoto",
       email: "soporte.ti@fundatur.gob.ve",
       phone: "+58 414-5550202"
     }
@@ -250,25 +250,25 @@ const INITIAL_SESSIONS = [
     week: "Semanas 8 - 11",
     status: "Completado",
     statusColor: "sky",
-    title: "Despliegue de Mesa de Ayuda GLPI y Soporte Remoto RustDesk",
+    title: "Despliegue de Mesa de Ayuda y Soporte Remoto RustDesk",
     date: "Diciembre 2024 - Enero 2025",
-    summary: "Puesta en marcha de GLPI para gestión centralizada de tickets e inventario de hardware/software, junto con RustDesk para asistencia remota en tiempo real hacia las sucursales del interior.",
+    summary: "Puesta en marcha de un sistema de tickets para gestión centralizada de requerimientos e inventario de hardware/software, junto con RustDesk para asistencia remota en tiempo real hacia las sucursales del interior.",
     objectives: [
-      "Instalar y configurar la instancia de GLPI adaptada a la nomenclatura de equipos FND-01 al FND-40.",
+      "Configurar el sistema de tickets adaptado a la nomenclatura de equipos FND-01 al FND-40.",
       "Configurar el servidor y clientes de RustDesk para soporte remoto directo hacia Maracay, Maracaibo y Puerto La Cruz.",
       "Validar el flujo de soporte técnico operado por solo 2 personas (Ingeniero en Sistemas y Técnico en Informática)."
     ],
     resources: [
       {
         id: "res-3-1",
-        title: "Video Demostrativo del Sistema de Tickets GLPI y RustDesk",
+        title: "Video Demostrativo del Sistema de Tickets y RustDesk",
         type: "video",
         driveUrl: "https://drive.google.com/file/d/1vC_EX_VIDEO_INSTALACION_CAMPO/view?usp=sharing",
         description: "Simulación de resolución de falla remota en la sucursal Maracaibo mediante enlace RustDesk desde Caracas."
       },
       {
         id: "res-3-2",
-        title: "Manual Técnico de Administración de GLPI e Inventario",
+        title: "Manual Técnico de Administración del Sistema de Tickets e Inventario",
         type: "pdf",
         driveUrl: "https://drive.google.com/file/d/1vC_EX_MANUAL_TECNICO_RED/view?usp=sharing",
         description: "Guía de configuración para categorías de tickets, prioridades y ciclo de vida de incidencias."
@@ -674,8 +674,8 @@ const FUNDATUR_INFO = {
 
   plataformaSoporte: {
     herramientas: {
-      glpi: {
-        nombre: "GLPI",
+      tickets: {
+        nombre: "Sistema de Tickets",
         descripcion: "Software de Mesa de Ayuda e Inventario con sistema de tickets y seguimiento de hardware/software."
       },
       rustdesk: {
@@ -689,11 +689,11 @@ const FUNDATUR_INFO = {
       baja: "24 a 48 horas (Instalación de programas aprobados o consultas generales)"
     },
     protocoloPasos: [
-      { paso: 1, titulo: "Registro del reporte", detalle: "El usuario ingresa a GLPI e indica sede, código de equipo (FND-XX) y problema." },
+      { paso: 1, titulo: "Registro del reporte", detalle: "El usuario ingresa al sistema de tickets e indica sede, código de equipo (FND-XX) y problema." },
       { paso: 2, titulo: "Asignación de prioridad", detalle: "Tecnología evalúa e indica la prioridad (Alta <1h, Media <4h, Baja 24-48h)." },
       { paso: 3, titulo: "Atención Nivel 1", detalle: "Técnico en Informática resuelve fallas habituales presencialmente o vía RustDesk." },
       { paso: 4, titulo: "Escalamiento Nivel 2", detalle: "Ingeniero en Sistemas atiende revisiones profundas, cambio de piezas o reemplazo por convenio." },
-      { paso: 5, titulo: "Validación y cierre", detalle: "El usuario confirma la solución y se cierra el ticket en GLPI." }
+      { paso: 5, titulo: "Validación y cierre", detalle: "El usuario confirma la solución y se cierra el ticket." }
     ]
   }
 };
@@ -1308,7 +1308,7 @@ const INVENTORY_DATA = [
     "storage": "SSD 512 GB NVMe",
     "status": "Sin fallas",
     "failureType": "Ninguna",
-    "diagnostics": "Gestión financiera regional estable y comunicada vía GLPI/RustDesk.",
+    "diagnostics": "Gestión financiera regional estable y comunicada mediante el sistema de soporte y asistencia remota.",
     "priority": "Normal",
     "userAssigned": "Administrador PLC",
     "lastReview": "2024-11-14"
@@ -1398,7 +1398,7 @@ const INVENTORY_DATA = [
     "storage": "HDD 500 GB mecánico",
     "status": "Con falla",
     "failureType": "Software",
-    "diagnostics": "Modificación no autorizada de drivers de red. Pérdida intermitente de conectividad GLPI.",
+    "diagnostics": "Modificación no autorizada de drivers de red. Pérdida intermitente de conectividad del sistema de soporte.",
     "priority": "Media",
     "userAssigned": "Asistente PLC",
     "lastReview": "2024-11-08"

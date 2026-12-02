@@ -10,7 +10,7 @@ export const CONFIG = {
     subject: "Diagnóstico Tecnológico e Infraestructura de TI • Proyecto Socio Tecnológico",
     trayecto: "PNF en Ingeniería en Informática",
     academicPeriod: "Periodo Académico 2026-2027",
-    projectTitle: "Auditoría del Parque Informático, Implementación de Mesa de Ayuda GLPI / RustDesk y Plan de Reemplazo Tecnológico en 4 Sedes",
+    projectTitle: "Auditoría del Parque Informático, Implementación de Mesa de Ayuda Sistema de Tickets / RustDesk y Plan de Reemplazo Tecnológico en 4 Sedes",
     authors: [
       { name: "Estudiante 1 / Investigador", role: "Jefe de Área TI (Ing. en Sistemas) / Plataforma Web" },
       { name: "Estudiante 2 / Investigador", role: "Soporte Operativo (Técnico en Informática) / Levantamiento de Campo" }
