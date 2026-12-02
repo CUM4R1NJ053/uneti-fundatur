@@ -9,21 +9,21 @@
     content="Plataforma de Diagnóstico Tecnológico, Auditoría de Parque Informático (40 Equipos), Mesa de Ayuda GLPI/RustDesk y Proyecto Socio Tecnológico de FUNDATUR SOCIAL en alianza con UNETI." />
   <meta name="theme-color" content="#0A3D4A" />
 
-  
+
   <link rel="icon" type="image/png" href="assets/favicon.png" />
 
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
     rel="stylesheet" />
 
-  
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-  
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -50,7 +50,7 @@
     }
   </script>
 
-  
+
   <link rel="stylesheet" href="css/styles.css?v=20261128" />
 </head>
 
@@ -86,7 +86,7 @@
   <header class="glass-header sticky top-0 z-30 transition-all">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
 
-      
+
       <a href="#hero" class="flex items-center gap-3.5 group">
         <img src="assets/logo-uneti.png" alt="Logo Oficial UNETI"
           class="h-12 sm:h-14 w-auto object-contain transition-transform group-hover:scale-105 rounded-xl bg-white p-1 shadow-md shadow-teal-900/20">
@@ -103,8 +103,8 @@
         </div>
       </a>
 
-      
-            
+
+
       <nav id="main-nav" class="hidden lg:flex items-center gap-1.5 text-xs font-semibold text-slate-200">
         <button type="button" onclick="window.navManager.switchSection('institucional')" data-section="institucional"
           class="nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 bg-teal-500/20 text-teal-200 border border-teal-400/50 shadow-sm shadow-teal-500/20 font-bold"
@@ -115,9 +115,9 @@
 
         <button type="button" onclick="window.navManager.switchSection('inventario')" data-section="inventario"
           class="nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium"
-          title="Ver Auditoría del Parque Informático y Gestión de 40 Equipos">
-          <i class="fa-solid fa-table-list text-xs text-emerald-400"></i>
-          <span>Inventario (40 Equipos)</span>
+          title="Ver Diagnóstico Técnico del Parque Informático y Gestión de 40 Equipos">
+          <i class="fa-solid fa-stethoscope text-xs text-teal-400"></i>
+          <span>Diagnóstico (40 Equipos)</span>
         </button>
 
         <button type="button" onclick="window.navManager.switchSection('soporte-glpi')" data-section="soporte-glpi"
@@ -127,11 +127,12 @@
           <span>Mesa de Ayuda (GLPI)</span>
         </button>
 
-        <button type="button" onclick="window.navManager.switchSection('habilidades-blandas')" data-section="habilidades-blandas"
+        <button type="button" onclick="window.navManager.switchSection('habilidades-blandas')"
+          data-section="habilidades-blandas"
           class="nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium"
-          title="Ver Guía de Habilidades Blandas y Atención al Usuario">
-          <i class="fa-solid fa-handshake-angle text-xs text-amber-400"></i>
-          <span>Habilidades Blandas</span>
+          title="Ver Guía de Habilidades Blandas y Técnicas en Soporte TI">
+          <i class="fa-solid fa-brain text-xs text-amber-400"></i>
+          <span>Habilidades Blandas y Técnicas</span>
         </button>
 
         <button type="button" onclick="window.navManager.switchSection('sesiones')" data-section="sesiones"
@@ -142,16 +143,16 @@
         </button>
 
         <button type="button" onclick="window.navManager.switchSection('equipo')" data-section="equipo"
-          class="nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium"
+          class="hidden nav-tab-btn px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium"
           title="Ver Equipo de Investigadores y Jurado Académico">
           <i class="fa-solid fa-users text-xs text-rose-400"></i>
           <span>Equipo UNETI</span>
         </button>
       </nav>
 
-      
+
       <div class="flex items-center gap-3">
-        
+
         <button id="btn-test-drive-nav" onclick="window.ui.testDriveUrl()"
           class="hidden items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border border-slate-700/80 text-xs font-medium transition"
           title="Verificar validez de un enlace de Google Drive (Docente / Administrador)">
@@ -159,7 +160,7 @@
           <span>Probar Enlace</span>
         </button>
 
-        
+
         <button id="btn-nav-login" onclick="window.ui.openLoginModal()"
           class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold border transition shadow-sm">
           <i class="fa-solid fa-shield-halved text-amber-300"></i>
@@ -170,7 +171,9 @@
     </div>
   </header>
   <!-- Nav móvil -->
-  <div class="lg:hidden sticky top-16 z-30 backdrop-blur-md border-b border-teal-900/50 px-3 py-2 flex items-center gap-2 overflow-x-auto scrollbar-none text-xs" style="background:rgba(7,41,58,0.96)">
+  <div
+    class="lg:hidden sticky top-16 z-30 backdrop-blur-md border-b border-teal-900/50 px-3 py-2 flex items-center gap-2 overflow-x-auto scrollbar-none text-xs"
+    style="background:rgba(7,41,58,0.96)">
     <button type="button" onclick="window.navManager.switchSection('institucional')" data-section="institucional"
       class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 bg-teal-500/20 text-teal-200 border border-teal-400/50 shadow-sm shadow-teal-500/20 font-bold">
       <i class="fa-solid fa-building-columns text-[11px] text-amber-300"></i>
@@ -186,7 +189,8 @@
       <i class="fa-solid fa-headset text-[11px] text-teal-400"></i>
       <span>Mesa de Ayuda</span>
     </button>
-    <button type="button" onclick="window.navManager.switchSection('habilidades-blandas')" data-section="habilidades-blandas"
+    <button type="button" onclick="window.navManager.switchSection('habilidades-blandas')"
+      data-section="habilidades-blandas"
       class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
       <i class="fa-solid fa-handshake-angle text-[11px] text-amber-400"></i>
       <span>Habilidades Blandas</span>
@@ -197,7 +201,7 @@
       <span>Fases UNETI</span>
     </button>
     <button type="button" onclick="window.navManager.switchSection('equipo')" data-section="equipo"
-      class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
+      class="hidden nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
       <i class="fa-solid fa-users text-[11px] text-rose-400"></i>
       <span>Equipo</span>
     </button>
@@ -206,12 +210,13 @@
   <!-- Hero -->
   <main class="flex-1">
 
-    
+
     <section id="banner-section" class="pt-6 sm:pt-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div
         class="relative rounded-3xl overflow-hidden border border-teal-400/30 shadow-2xl shadow-teal-950/70 group glass-panel p-2">
         <div class="relative rounded-2xl overflow-hidden">
-          <img src="assets/banner-fundatur.jpeg" alt="Banner Oficial FUNDATUR SOCIAL: Turismo Accesible para quienes mueven el país"
+          <img src="assets/banner-fundatur.jpeg"
+            alt="Banner Oficial FUNDATUR SOCIAL: Turismo Accesible para quienes mueven el país"
             class="w-full h-auto object-cover max-h-[360px] sm:max-h-[440px] transition duration-700 group-hover:scale-[1.015]">
           <div
             class="absolute inset-0 bg-gradient-to-t from-[#07293A]/95 via-[#07293A]/35 to-transparent flex flex-col justify-end p-4 sm:p-8">
@@ -245,7 +250,7 @@
     <!-- Sección institucional -->
     <section id="institucional" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-b border-slate-800/60">
 
-      
+
       <div class="text-center mb-10">
         <div
           class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-xs font-semibold uppercase tracking-widest mb-4">
@@ -271,9 +276,9 @@
         </p>
       </div>
 
-      
+
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-700 hover:border-teal-500/40 transition group">
           <div class="flex items-center gap-3 mb-3">
             <div
@@ -287,7 +292,7 @@
             regional del país.
           </p>
         </div>
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-700 hover:border-purple-500/40 transition group">
           <div class="flex items-center gap-3 mb-3">
             <div
@@ -301,7 +306,7 @@
             nuestras sedes.
           </p>
         </div>
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-700 hover:border-emerald-500/40 transition group">
           <div class="flex items-center gap-3 mb-3">
             <div
@@ -323,13 +328,13 @@
         </div>
       </div>
 
-      
+
       <div class="mb-10">
         <div class="flex items-center gap-3 mb-5">
           <i class="fa-solid fa-sitemap text-teal-300 text-xl"></i>
           <h3 class="text-white font-bold text-lg">Organigrama Institucional</h3>
         </div>
-        
+
         <div class="flex flex-col items-center">
           <div
             class="glass-panel px-6 py-3 rounded-xl border-2 border-amber-400/50 bg-amber-950/40 text-center mb-3 w-full max-w-xs">
@@ -337,9 +342,9 @@
                 class="fa-solid fa-crown mr-1.5 text-amber-400"></i>Presidencia Ejecutiva</div>
             <div class="text-slate-400 text-xs mt-0.5">Dirección estratégica y convenios</div>
           </div>
-          
+
           <div class="w-0.5 h-6 bg-slate-600"></div>
-          
+
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 w-full mt-0">
             <div class="glass-panel p-4 rounded-xl border border-slate-700 hover:border-teal-500/30 transition">
               <div class="flex items-start gap-2">
@@ -405,9 +410,9 @@
         </div>
       </div>
 
-      
+
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-700">
           <div class="flex items-center gap-2 mb-4">
             <i class="fa-solid fa-location-dot text-amber-300 text-lg"></i>
@@ -449,7 +454,7 @@
           </div>
         </div>
 
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-700">
           <div class="flex items-center gap-2 mb-4">
             <i class="fa-solid fa-graduation-cap text-purple-400 text-lg"></i>
@@ -488,14 +493,18 @@
       <div class="mt-12 mb-10">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
           <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-950/70 border border-teal-500/30 text-teal-200 text-[11px] font-semibold uppercase tracking-widest mb-2">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-950/70 border border-teal-500/30 text-teal-200 text-[11px] font-semibold uppercase tracking-widest mb-2">
               <i class="fa-solid fa-compass text-amber-300"></i>
               Zonas de Viaje
             </div>
-            <h3 class="text-white font-black text-2xl tracking-tight">Destinos Turísticos <span class="text-amber-400">Nacionales</span></h3>
-            <p class="text-slate-300 text-xs sm:text-sm mt-1">Rutas recreacionales y ecoturísticas disponibles para estudiantes y trabajadores públicos.</p>
+            <h3 class="text-white font-black text-2xl tracking-tight">Destinos Turísticos <span
+                class="text-amber-400">Nacionales</span></h3>
+            <p class="text-slate-300 text-xs sm:text-sm mt-1">Rutas recreacionales y ecoturísticas disponibles para
+              estudiantes y trabajadores públicos.</p>
           </div>
-          <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-200 bg-teal-950/60 border border-teal-700/40 px-3 py-1.5 rounded-xl shrink-0">
+          <span
+            class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-200 bg-teal-950/60 border border-teal-700/40 px-3 py-1.5 rounded-xl shrink-0">
             <i class="fa-solid fa-umbrella-beach text-amber-300"></i>
             4 Regiones Activas
           </span>
@@ -503,12 +512,14 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <!-- Destino 1: Morrocoy & Los Roques -->
-          <article data-destino="morrocoy" class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
+          <article data-destino="morrocoy"
+            class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
             <div class="relative h-44 overflow-hidden">
               <img src="assets/destino-morrocoy.jpg" alt="Parque Nacional Morrocoy y Cayos"
                 class="w-full h-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/90 via-transparent to-transparent"></div>
-              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-teal-500/90 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
+              <span
+                class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-teal-500/90 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
                 Costa Caribeña
               </span>
               <span class="absolute bottom-3 left-3 text-white font-bold text-sm flex items-center gap-1.5">
@@ -517,32 +528,40 @@
             </div>
             <div class="p-4 flex-1 flex flex-col justify-between">
               <p class="text-slate-300 text-xs leading-relaxed mb-3">
-                Aguas cristalinas, cayos de arena blanca y traslados en peñero con jornada de playa guiada y recreación familiar.
+                Aguas cristalinas, cayos de arena blanca y traslados en peñero con jornada de playa guiada y recreación
+                familiar.
               </p>
               <div class="flex items-center justify-between text-[11px] pt-2 border-t border-teal-800/40">
-                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-sun text-amber-300 mr-1"></i> Todo el año</span>
+                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-sun text-amber-300 mr-1"></i> Todo el
+                  año</span>
                 <span class="text-amber-300 font-bold">Playa & Cayos</span>
               </div>
-          <details class="mt-3 group">
-            <summary class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
-              <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
-              <span>▶ Ver itinerario día a día</span>
-            </summary>
-            <div class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
-              <p><strong>Día 1:</strong> Salida matutina desde Caracas/Maracay, llegada a Chichiriviche y embarque en peñero hacia Cayo Sombrero. Disfrute de playas cristalinas, toldo y almuerzo marino.</p>
-              <p><strong>Día 2:</strong> Tour por Cayo Muerto y Cayo Peraza, sesión de snorkeling y retorno en la tarde a punto de origen.</p>
-            </div>
-          </details>
+              <details class="mt-3 group">
+                <summary
+                  class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
+                  <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
+                  <span>▶ Ver itinerario día a día</span>
+                </summary>
+                <div
+                  class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
+                  <p><strong>Día 1:</strong> Salida matutina desde Caracas/Maracay, llegada a Chichiriviche y embarque
+                    en peñero hacia Cayo Sombrero. Disfrute de playas cristalinas, toldo y almuerzo marino.</p>
+                  <p><strong>Día 2:</strong> Tour por Cayo Muerto y Cayo Peraza, sesión de snorkeling y retorno en la
+                    tarde a punto de origen.</p>
+                </div>
+              </details>
             </div>
           </article>
 
           <!-- Destino 2: Isla de Margarita -->
-          <article data-destino="margarita" class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
+          <article data-destino="margarita"
+            class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
             <div class="relative h-44 overflow-hidden">
               <img src="assets/destino-margarita.jpg" alt="Isla de Margarita y Bahías"
                 class="w-full h-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/90 via-transparent to-transparent"></div>
-              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
+              <span
+                class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
                 Destino Insular
               </span>
               <span class="absolute bottom-3 left-3 text-white font-bold text-sm flex items-center gap-1.5">
@@ -551,33 +570,41 @@
             </div>
             <div class="p-4 flex-1 flex flex-col justify-between">
               <p class="text-slate-300 text-xs leading-relaxed mb-3">
-                Posadas conveniadas frente al mar, recorridos históricos por castillos coloniales y atardeceres en Playa El Agua.
+                Posadas conveniadas frente al mar, recorridos históricos por castillos coloniales y atardeceres en Playa
+                El Agua.
               </p>
               <div class="flex items-center justify-between text-[11px] pt-2 border-t border-teal-800/40">
-                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-ship text-teal-300 mr-1"></i> Ferry / Aéreo</span>
+                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-ship text-teal-300 mr-1"></i> Ferry /
+                  Aéreo</span>
                 <span class="text-amber-300 font-bold">Sol & Cultura</span>
               </div>
-          <details class="mt-3 group">
-            <summary class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
-              <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
-              <span>▶ Ver itinerario día a día</span>
-            </summary>
-            <div class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
-              <p><strong>Día 1:</strong> Bienvenida en Aeropuerto/Ferry, traslado a posada con piscina en El Valle, tarde libre en Playa El Agua.</p>
-              <p><strong>Día 2:</strong> Excursión en peñero por la Laguna de La Restinga y tarde de compras en Porlamar.</p>
-              <p><strong>Día 3:</strong> Visita a Juan Griego, atardecer en la bahía y traslado de salida.</p>
-            </div>
-          </details>
+              <details class="mt-3 group">
+                <summary
+                  class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
+                  <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
+                  <span>▶ Ver itinerario día a día</span>
+                </summary>
+                <div
+                  class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
+                  <p><strong>Día 1:</strong> Bienvenida en Aeropuerto/Ferry, traslado a posada con piscina en El Valle,
+                    tarde libre en Playa El Agua.</p>
+                  <p><strong>Día 2:</strong> Excursión en peñero por la Laguna de La Restinga y tarde de compras en
+                    Porlamar.</p>
+                  <p><strong>Día 3:</strong> Visita a Juan Griego, atardecer en la bahía y traslado de salida.</p>
+                </div>
+              </details>
             </div>
           </article>
 
           <!-- Destino 3: Andes Venezolanos / Mérida -->
-          <article data-destino="merida" class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
+          <article data-destino="merida"
+            class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
             <div class="relative h-44 overflow-hidden">
               <img src="assets/destino-merida.jpg" alt="Sierra Nevada de Mérida"
                 class="w-full h-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/90 via-transparent to-transparent"></div>
-              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
+              <span
+                class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
                 Alta Montaña
               </span>
               <span class="absolute bottom-3 left-3 text-white font-bold text-sm flex items-center gap-1.5">
@@ -586,34 +613,41 @@
             </div>
             <div class="p-4 flex-1 flex flex-col justify-between">
               <p class="text-slate-300 text-xs leading-relaxed mb-3">
-                Clima de páramo, cabañas turísticas, ruta por pueblos andinos, parques temáticos y vistas al Sistema Teleférico Mukumbarí.
+                Clima de páramo, cabañas turísticas, ruta por pueblos andinos, parques temáticos y vistas al Sistema
+                Teleférico Mukumbarí.
               </p>
               <div class="flex items-center justify-between text-[11px] pt-2 border-t border-teal-800/40">
-                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-mountain text-emerald-300 mr-1"></i> Ecoturismo</span>
+                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-mountain text-emerald-300 mr-1"></i>
+                  Ecoturismo</span>
                 <span class="text-amber-300 font-bold">Montaña & Páramo</span>
               </div>
-          <details class="mt-3 group">
-            <summary class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
-              <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
-              <span>▶ Ver itinerario día a día</span>
-            </summary>
-            <div class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
-              <p><strong>Día 1:</strong> Arribo a Mérida, recepción con chocolate caliente y hospedaje en cabaña andina.</p>
-              <p><strong>Día 2:</strong> Recorrido por el Parque Nacional Sierra Nevada y Laguna de Mucubají.</p>
-              <p><strong>Día 3:</strong> Visita a Los Aleros o Pueblos del Sur y paseo por el casco histórico.</p>
-              <p><strong>Día 4:</strong> Desayuno andino, tiempo para compras de artesanía y despedida.</p>
-            </div>
-          </details>
+              <details class="mt-3 group">
+                <summary
+                  class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
+                  <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
+                  <span>▶ Ver itinerario día a día</span>
+                </summary>
+                <div
+                  class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
+                  <p><strong>Día 1:</strong> Arribo a Mérida, recepción con chocolate caliente y hospedaje en cabaña
+                    andina.</p>
+                  <p><strong>Día 2:</strong> Recorrido por el Parque Nacional Sierra Nevada y Laguna de Mucubají.</p>
+                  <p><strong>Día 3:</strong> Visita a Los Aleros o Pueblos del Sur y paseo por el casco histórico.</p>
+                  <p><strong>Día 4:</strong> Desayuno andino, tiempo para compras de artesanía y despedida.</p>
+                </div>
+              </details>
             </div>
           </article>
 
           <!-- Destino 4: Canaima & Gran Sabana -->
-          <article data-destino="canaima" class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
+          <article data-destino="canaima"
+            class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-amber-400/50 transition group flex flex-col">
             <div class="relative h-44 overflow-hidden">
               <img src="assets/destino-canaima.jpg" alt="Parque Nacional Canaima y Tepuyes"
                 class="w-full h-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/90 via-transparent to-transparent"></div>
-              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-orange-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
+              <span
+                class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-orange-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider shadow">
                 Aventura Natural
               </span>
               <span class="absolute bottom-3 left-3 text-white font-bold text-sm flex items-center gap-1.5">
@@ -622,29 +656,36 @@
             </div>
             <div class="p-4 flex-1 flex flex-col justify-between">
               <p class="text-slate-300 text-xs leading-relaxed mb-3">
-                Expediciones a lagunas, saltos de agua y tepuyes milenarios con guías certificados y campamentos ecológicos.
+                Expediciones a lagunas, saltos de agua y tepuyes milenarios con guías certificados y campamentos
+                ecológicos.
               </p>
               <div class="flex items-center justify-between text-[11px] pt-2 border-t border-teal-800/40">
-                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-leaf text-emerald-300 mr-1"></i> Campamentos</span>
+                <span class="text-teal-200 font-semibold"><i class="fa-solid fa-leaf text-emerald-300 mr-1"></i>
+                  Campamentos</span>
                 <span class="text-amber-300 font-bold">Selva & Saltos</span>
               </div>
-          <details class="mt-3 group">
-            <summary class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
-              <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
-              <span>▶ Ver itinerario día a día</span>
-            </summary>
-            <div class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
-              <p><strong>Día 1:</strong> Vuelo puerto Ordaz/Maiquetía a Canaima, navegación en curiara por la Laguna de Canaima y saltos Hacha y Sapo.</p>
-              <p><strong>Día 2:</strong> Excursión hacia el Salto Ángel (Kerepakupai Vená) con pernocta o retorno según paquete.</p>
-              <p><strong>Día 3:</strong> Desayuno en el campamento, baño en corrientes del río Carrao y traslado de retorno.</p>
-            </div>
-          </details>
+              <details class="mt-3 group">
+                <summary
+                  class="cursor-pointer text-amber-400 font-semibold text-sm flex items-center gap-2 list-none py-1">
+                  <i class="fa-solid fa-chevron-right transition-transform group-open:rotate-90"></i>
+                  <span>▶ Ver itinerario día a día</span>
+                </summary>
+                <div
+                  class="mt-2 p-3 rounded-xl bg-slate-900/80 border border-teal-500/30 text-xs space-y-2 text-slate-300">
+                  <p><strong>Día 1:</strong> Vuelo puerto Ordaz/Maiquetía a Canaima, navegación en curiara por la Laguna
+                    de Canaima y saltos Hacha y Sapo.</p>
+                  <p><strong>Día 2:</strong> Excursión hacia el Salto Ángel (Kerepakupai Vená) con pernocta o retorno
+                    según paquete.</p>
+                  <p><strong>Día 3:</strong> Desayuno en el campamento, baño en corrientes del río Carrao y traslado de
+                    retorno.</p>
+                </div>
+              </details>
             </div>
           </article>
         </div>
       </div>
 
-            <!-- Filtros de Destino -->
+      <!-- Filtros de Destino -->
       <div id="filtros-destinos" class="glass-panel p-5 rounded-2xl border border-teal-500/30 mb-8 space-y-4">
         <h3 class="text-white font-bold text-lg flex items-center gap-2">
           <i class="fa-solid fa-filter text-amber-300"></i>
@@ -653,7 +694,8 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
             <label for="filtro-region" class="block text-slate-300 text-xs font-semibold mb-1">Región</label>
-            <select id="filtro-region" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400">
+            <select id="filtro-region"
+              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400">
               <option value="all">Todas las regiones</option>
               <option value="costa">Costa</option>
               <option value="montana">Montaña</option>
@@ -662,7 +704,8 @@
           </div>
           <div>
             <label for="filtro-precio" class="block text-slate-300 text-xs font-semibold mb-1">Rango de Precio</label>
-            <select id="filtro-precio" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400">
+            <select id="filtro-precio"
+              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-xs text-slate-100 focus:outline-none focus:border-teal-400">
               <option value="all">Todos los precios</option>
               <option value="economico">Económico</option>
               <option value="moderado">Moderado</option>
@@ -671,30 +714,35 @@
           </div>
           <div class="flex items-center pt-5">
             <label class="inline-flex items-center gap-2 cursor-pointer text-xs text-slate-300 font-semibold">
-              <input type="checkbox" id="filtro-accesible" class="w-4 h-4 rounded bg-slate-900 border-teal-800 text-teal-500 focus:ring-teal-400">
+              <input type="checkbox" id="filtro-accesible"
+                class="w-4 h-4 rounded bg-slate-900 border-teal-800 text-teal-500 focus:ring-teal-400">
               <span>Turismo Accesible</span>
             </label>
           </div>
         </div>
-        <p id="filtro-resultado-txt" class="text-xs text-teal-300 font-medium">Mostrando todos los destinos (4 activos)</p>
+        <p id="filtro-resultado-txt" class="text-xs text-teal-300 font-medium">Mostrando todos los destinos (4 activos)
+        </p>
       </div>
 
       <!-- Cotizador de Paquetes -->
       <div id="cotizador" class="glass-panel p-6 sm:p-8 rounded-2xl border border-teal-500/40 mb-10 space-y-6">
         <div class="flex items-center gap-3 border-b border-teal-900/60 pb-4">
-          <div class="w-10 h-10 rounded-xl bg-teal-950 border border-teal-500/40 flex items-center justify-center text-amber-300 text-lg">
+          <div
+            class="w-10 h-10 rounded-xl bg-teal-950 border border-teal-500/40 flex items-center justify-center text-amber-300 text-lg">
             <i class="fa-solid fa-calculator"></i>
           </div>
           <div>
             <h3 class="text-white font-black text-xl">Cotizador Automático de Paquetes Turísticos</h3>
-            <p class="text-xs text-slate-300">Calcula al instante las tarifas subsidiadas de FUNDATUR SOCIAL con descuentos especiales.</p>
+            <p class="text-xs text-slate-300">Calcula al instante las tarifas subsidiadas de FUNDATUR SOCIAL con
+              descuentos especiales.</p>
           </div>
         </div>
 
         <form id="cotizador-form" class="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs">
           <div>
             <label for="cot-paquete" class="block text-slate-300 font-semibold mb-1">Paquete Turístico</label>
-            <select id="cot-paquete" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+            <select id="cot-paquete"
+              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
               <option value="morrocoy-basico">Morrocoy Básico ($45)</option>
               <option value="margarita-familiar">Margarita Familiar ($40/pers)</option>
               <option value="merida-aventura">Mérida Aventura ($185)</option>
@@ -704,12 +752,14 @@
 
           <div>
             <label for="cot-personas" class="block text-slate-300 font-semibold mb-1">Número de Personas</label>
-            <input type="number" id="cot-personas" min="1" max="20" value="1" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+            <input type="number" id="cot-personas" min="1" max="20" value="1"
+              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
           </div>
 
           <div>
             <label for="cot-temporada" class="block text-slate-300 font-semibold mb-1">Temporada</label>
-            <select id="cot-temporada" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+            <select id="cot-temporada"
+              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
               <option value="normal">Normal (1.0x)</option>
               <option value="alta">Alta (1.25x)</option>
             </select>
@@ -717,7 +767,8 @@
 
           <div>
             <label for="cot-beneficiario" class="block text-slate-300 font-semibold mb-1">Descuento Beneficiario</label>
-            <select id="cot-beneficiario" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+            <select id="cot-beneficiario"
+              class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
               <option value="ninguno">Sin descuento (0%)</option>
               <option value="estudiante">Estudiante (30%)</option>
               <option value="publico">Público (20%)</option>
@@ -728,25 +779,30 @@
         <div id="cotizador-resultado" class="mt-4"></div>
 
         <div class="flex justify-end pt-2">
-          <button type="button" id="btn-voucher" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs transition flex items-center gap-2 shadow-lg shadow-amber-500/20">
+          <button type="button" id="btn-voucher"
+            class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs transition flex items-center gap-2 shadow-lg shadow-amber-500/20">
             <i class="fa-solid fa-file-arrow-down"></i>
             <span>Descargar Voucher (.txt)</span>
           </button>
         </div>
       </div>
 
-<!-- Paquetes y Promociones -->
+      <!-- Paquetes y Promociones -->
       <div class="mb-4">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
           <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-2">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-2">
               <i class="fa-solid fa-tags text-amber-300"></i>
               Paquetes y Promociones
             </div>
-            <h3 class="text-white font-black text-2xl tracking-tight">Planes Sociales <span class="text-teal-300">y Descuentos</span></h3>
-            <p class="text-slate-300 text-xs sm:text-sm mt-1">Tarifas subsidiadas con facilidades de pago para comunidad universitaria y sector público.</p>
+            <h3 class="text-white font-black text-2xl tracking-tight">Planes Sociales <span class="text-teal-300">y
+                Descuentos</span></h3>
+            <p class="text-slate-300 text-xs sm:text-sm mt-1">Tarifas subsidiadas con facilidades de pago para comunidad
+              universitaria y sector público.</p>
           </div>
-          <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-200 bg-amber-950/50 border border-amber-500/35 px-3 py-1.5 rounded-xl shrink-0">
+          <span
+            class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-200 bg-amber-950/50 border border-amber-500/35 px-3 py-1.5 rounded-xl shrink-0">
             <i class="fa-solid fa-percent text-amber-300"></i>
             Hasta 35% de Descuento Social
           </span>
@@ -754,49 +810,60 @@
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           <!-- Paquete 1 -->
-          <div class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-teal-400/60 transition flex flex-col">
+          <div
+            class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-teal-400/60 transition flex flex-col">
             <div class="relative h-40 overflow-hidden">
               <img src="assets/destino-morrocoy.jpg" alt="Promoción Full Day Playero Morrocoy"
                 class="w-full h-full object-cover" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/95 via-[#021521]/30 to-transparent"></div>
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 font-black text-xs shadow">
+              <span
+                class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 font-black text-xs shadow">
                 -30% ESTUDIANTES
               </span>
               <div class="absolute bottom-3 left-4 right-4">
-                <div class="text-teal-300 text-[11px] font-bold uppercase tracking-wider">Escapada de Fin de Semana</div>
+                <div class="text-teal-300 text-[11px] font-bold uppercase tracking-wider">Escapada de Fin de Semana
+                </div>
                 <h4 class="text-white font-extrabold text-base">Full Day Caribeño Morrocoy</h4>
               </div>
             </div>
             <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
               <ul class="space-y-2 text-xs text-slate-300">
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-300"></i> Transporte ida y vuelta desde Caracas / Maracay</li>
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-300"></i> Traslado marítimo a Cayo Sombrero + toldo</li>
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-300"></i> Desayuno, almuerzo playero e hidratación</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-300"></i> Transporte ida y
+                  vuelta desde Caracas / Maracay</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-300"></i> Traslado marítimo a
+                  Cayo Sombrero + toldo</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-300"></i> Desayuno, almuerzo
+                  playero e hidratación</li>
               </ul>
               <div class="pt-3 border-t border-teal-800/40 flex items-center justify-between">
                 <div>
                   <span class="text-[11px] text-slate-400 line-through block">$45 USD</span>
-                  <span class="text-lg font-black text-amber-300">$31 USD <span class="text-[11px] font-medium text-slate-300">/ persona</span></span>
+                  <span class="text-lg font-black text-amber-300">$31 USD <span
+                      class="text-[11px] font-medium text-slate-300">/ persona</span></span>
                 </div>
-                <span class="px-3 py-1.5 rounded-xl bg-teal-500/20 text-teal-200 border border-teal-400/40 text-xs font-bold">
+                <span
+                  class="px-3 py-1.5 rounded-xl bg-teal-500/20 text-teal-200 border border-teal-400/40 text-xs font-bold">
                   Cupo Social
                 </span>
               </div>
-            
-              <button type="button" data-reservar="morrocoy-basico" class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+
+              <button type="button" data-reservar="morrocoy-basico"
+                class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
                 <i class="fa-solid fa-umbrella-beach"></i>
                 <span>🏖 Reservar Este Paquete</span>
               </button>
-</div>
+            </div>
           </div>
 
           <!-- Paquete 2 -->
-          <div class="glass-panel rounded-2xl overflow-hidden border border-amber-400/40 hover:border-amber-300/70 transition flex flex-col shadow-lg shadow-amber-950/20">
+          <div
+            class="glass-panel rounded-2xl overflow-hidden border border-amber-400/40 hover:border-amber-300/70 transition flex flex-col shadow-lg shadow-amber-950/20">
             <div class="relative h-40 overflow-hidden">
               <img src="assets/destino-margarita.jpg" alt="Promoción Vacacional Isla de Margarita"
                 class="w-full h-full object-cover" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/95 via-[#021521]/30 to-transparent"></div>
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-teal-400 text-slate-950 font-black text-xs shadow">
+              <span
+                class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-teal-400 text-slate-950 font-black text-xs shadow">
                 PROMO FAMILIAR 4x3
               </span>
               <div class="absolute bottom-3 left-4 right-4">
@@ -806,34 +873,42 @@
             </div>
             <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
               <ul class="space-y-2 text-xs text-slate-300">
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-300"></i> Posada turística con piscina y aire acondicionado</li>
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-300"></i> Desayunos incluidos + tour de playas y compras</li>
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-300"></i> 4to acompañante gratis para nómina pública</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-300"></i> Posada turística
+                  con piscina y aire acondicionado</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-300"></i> Desayunos incluidos
+                  + tour de playas y compras</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-300"></i> 4to acompañante
+                  gratis para nómina pública</li>
               </ul>
               <div class="pt-3 border-t border-teal-800/40 flex items-center justify-between">
                 <div>
                   <span class="text-[11px] text-slate-400 line-through block">$160 USD</span>
-                  <span class="text-lg font-black text-amber-300">$115 USD <span class="text-[11px] font-medium text-slate-300">/ persona</span></span>
+                  <span class="text-lg font-black text-amber-300">$115 USD <span
+                      class="text-[11px] font-medium text-slate-300">/ persona</span></span>
                 </div>
-                <span class="px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-200 border border-amber-400/40 text-xs font-bold">
+                <span
+                  class="px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-200 border border-amber-400/40 text-xs font-bold">
                   Más Solicitado
                 </span>
               </div>
-            
-              <button type="button" data-reservar="margarita-familiar" class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+
+              <button type="button" data-reservar="margarita-familiar"
+                class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
                 <i class="fa-solid fa-umbrella-beach"></i>
                 <span>🏖 Reservar Este Paquete</span>
               </button>
-</div>
+            </div>
           </div>
 
           <!-- Paquete 3 -->
-          <div class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-emerald-400/60 transition flex flex-col">
+          <div
+            class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 hover:border-emerald-400/60 transition flex flex-col">
             <div class="relative h-40 overflow-hidden">
-              <img src="assets/destino-merida.jpg" alt="Promoción Ruta Andina Mérida"
-                class="w-full h-full object-cover" loading="lazy" />
+              <img src="assets/destino-merida.jpg" alt="Promoción Ruta Andina Mérida" class="w-full h-full object-cover"
+                loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#021521]/95 via-[#021521]/30 to-transparent"></div>
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-emerald-400 text-slate-950 font-black text-xs shadow">
+              <span
+                class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-emerald-400 text-slate-950 font-black text-xs shadow">
                 -35% CONVENIO UNETI
               </span>
               <div class="absolute bottom-3 left-4 right-4">
@@ -843,96 +918,115 @@
             </div>
             <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
               <ul class="space-y-2 text-xs text-slate-300">
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Hospedaje en cabañas de montaña con chimenea</li>
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Paseo por Laguna de Mucubají y pueblos típicos</li>
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Pago fraccionado en 3 cuotas quincenales</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Hospedaje en
+                  cabañas de montaña con chimenea</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Paseo por Laguna
+                  de Mucubají y pueblos típicos</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Pago fraccionado
+                  en 3 cuotas quincenales</li>
               </ul>
               <div class="pt-3 border-t border-teal-800/40 flex items-center justify-between">
                 <div>
                   <span class="text-[11px] text-slate-400 line-through block">$185 USD</span>
-                  <span class="text-lg font-black text-amber-300">$120 USD <span class="text-[11px] font-medium text-slate-300">/ persona</span></span>
+                  <span class="text-lg font-black text-amber-300">$120 USD <span
+                      class="text-[11px] font-medium text-slate-300">/ persona</span></span>
                 </div>
-                <span class="px-3 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-200 border border-emerald-400/40 text-xs font-bold">
+                <span
+                  class="px-3 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-200 border border-emerald-400/40 text-xs font-bold">
                   Cuotas Flex
                 </span>
               </div>
-            
-              <button type="button" data-reservar="merida-aventura" class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+
+              <button type="button" data-reservar="merida-aventura"
+                class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
                 <i class="fa-solid fa-umbrella-beach"></i>
                 <span>🏖 Reservar Este Paquete</span>
               </button>
-</div>
+            </div>
           </div>
         </div>
       </div>
 
-    <!-- TESTIMONIOS -->
-    <div id="testimonios" class="mt-16 pt-12 border-t border-teal-800/40">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-3">
-          <i class="fa-solid fa-comments text-amber-300"></i>
-          Testimonios & Experiencias
-        </div>
-        <h3 class="text-white font-black text-2xl sm:text-3xl tracking-tight">Lo que dicen nuestros <span class="text-teal-300">viajeros y servidores</span></h3>
-        <p class="text-slate-300 text-xs sm:text-sm mt-2">Conoce las vivencias de estudiantes, profesores y trabajadores públicos que disfrutaron del turismo social.</p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-        <!-- Lista de Testimonios -->
-        <div class="lg:col-span-2 space-y-4" id="testimonios-lista">
-          <!-- Testimonios demo inyectados vía JS o HTML seguro -->
+      <!-- TESTIMONIOS -->
+      <div id="testimonios" class="mt-16 pt-12 border-t border-teal-800/40">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-3">
+            <i class="fa-solid fa-comments text-amber-300"></i>
+            Testimonios & Experiencias
+          </div>
+          <h3 class="text-white font-black text-2xl sm:text-3xl tracking-tight">Lo que dicen nuestros <span
+              class="text-teal-300">viajeros y servidores</span></h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2">Conoce las vivencias de estudiantes, profesores y
+            trabajadores públicos que disfrutaron del turismo social.</p>
         </div>
 
-        <!-- Formulario para dejar Testimonio -->
-        <div class="glass-panel p-6 rounded-2xl border border-teal-500/30 shadow-xl">
-          <h4 class="text-white font-black text-lg mb-2 flex items-center gap-2">
-            <i class="fa-solid fa-pen-nib text-amber-300"></i>
-            <span>Deja tu Testimonio</span>
-          </h4>
-          <p class="text-xs text-slate-300 mb-4">Comparte tu experiencia con FUNDATUR SOCIAL y la comunidad UNETI.</p>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <!-- Lista de Testimonios -->
+          <div class="lg:col-span-2 space-y-4" id="testimonios-lista">
+            <!-- Testimonios demo inyectados vía JS o HTML seguro -->
+          </div>
 
-          <form id="form-testimonio" class="space-y-4 text-xs">
-            <div>
-              <label for="test-nombre" class="block text-slate-300 font-semibold mb-1">Nombre y Apellido</label>
-              <input type="text" id="test-nombre" required placeholder="Ej. Prof. Carlos Mendoza" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
-            </div>
+          <!-- Formulario para dejar Testimonio -->
+          <div class="glass-panel p-6 rounded-2xl border border-teal-500/30 shadow-xl">
+            <h4 class="text-white font-black text-lg mb-2 flex items-center gap-2">
+              <i class="fa-solid fa-pen-nib text-amber-300"></i>
+              <span>Deja tu Testimonio</span>
+            </h4>
+            <p class="text-xs text-slate-300 mb-4">Comparte tu experiencia con FUNDATUR SOCIAL y la comunidad UNETI.</p>
 
-            <div>
-              <label for="test-destino" class="block text-slate-300 font-semibold mb-1">Destino Visitado</label>
-              <select id="test-destino" required class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
-                <option value="">Selecciona un destino...</option>
-                <option value="Morrocoy">Morrocoy & Los Roques</option>
-                <option value="Margarita">Isla de Margarita</option>
-                <option value="Mérida">Mérida & Páramo Andino</option>
-                <option value="Canaima">Canaima & Salto Ángel</option>
-              </select>
-            </div>
-
-            <div>
-              <label class="block text-slate-300 font-semibold mb-1">Calificación</label>
-              <div class="flex items-center gap-1.5 py-1" id="test-estrellas-container">
-                <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="1"><i class="fa-solid fa-star"></i></button>
-                <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="2"><i class="fa-solid fa-star"></i></button>
-                <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="3"><i class="fa-solid fa-star"></i></button>
-                <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="4"><i class="fa-solid fa-star"></i></button>
-                <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="5"><i class="fa-solid fa-star"></i></button>
-                <input type="hidden" id="test-rating" value="5">
+            <form id="form-testimonio" class="space-y-4 text-xs">
+              <div>
+                <label for="test-nombre" class="block text-slate-300 font-semibold mb-1">Nombre y Apellido</label>
+                <input type="text" id="test-nombre" required placeholder="Ej. Prof. Carlos Mendoza"
+                  class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
               </div>
-            </div>
 
-            <div>
-              <label for="test-texto" class="block text-slate-300 font-semibold mb-1">Tu Experiencia</label>
-              <textarea id="test-texto" rows="3" required placeholder="Cuéntanos cómo fue tu viaje, atención y hospedaje..." class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400"></textarea>
-            </div>
+              <div>
+                <label for="test-destino" class="block text-slate-300 font-semibold mb-1">Destino Visitado</label>
+                <select id="test-destino" required
+                  class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+                  <option value="">Selecciona un destino...</option>
+                  <option value="Morrocoy">Morrocoy & Los Roques</option>
+                  <option value="Margarita">Isla de Margarita</option>
+                  <option value="Mérida">Mérida & Páramo Andino</option>
+                  <option value="Canaima">Canaima & Salto Ángel</option>
+                </select>
+              </div>
 
-            <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-2.5 rounded-xl transition shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2">
-              <i class="fa-solid fa-paper-plane"></i>
-              <span>Publicar Testimonio</span>
-            </button>
-          </form>
+              <div>
+                <label class="block text-slate-300 font-semibold mb-1">Calificación</label>
+                <div class="flex items-center gap-1.5 py-1" id="test-estrellas-container">
+                  <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="1"><i
+                      class="fa-solid fa-star"></i></button>
+                  <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="2"><i
+                      class="fa-solid fa-star"></i></button>
+                  <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="3"><i
+                      class="fa-solid fa-star"></i></button>
+                  <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="4"><i
+                      class="fa-solid fa-star"></i></button>
+                  <button type="button" class="star-btn text-amber-400 text-lg focus:outline-none" data-value="5"><i
+                      class="fa-solid fa-star"></i></button>
+                  <input type="hidden" id="test-rating" value="5">
+                </div>
+              </div>
+
+              <div>
+                <label for="test-texto" class="block text-slate-300 font-semibold mb-1">Tu Experiencia</label>
+                <textarea id="test-texto" rows="3" required
+                  placeholder="Cuéntanos cómo fue tu viaje, atención y hospedaje..."
+                  class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400"></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-2.5 rounded-xl transition shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Publicar Testimonio</span>
+              </button>
+            </form>
+          </div>
         </div>
       </div>
-    </div>
     </section>
 
 
@@ -941,92 +1035,94 @@
 
       <div id="hero" class="relative pt-8 pb-12 sm:pt-12 sm:pb-16 overflow-hidden border-b border-teal-900/50">
 
-      
-      <div
-        class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[620px] h-[320px] bg-gradient-to-r from-teal-500/15 via-emerald-400/10 to-amber-500/15 blur-[120px] rounded-full pointer-events-none">
-      </div>
 
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="text-center max-w-4xl mx-auto space-y-5">
+        <div
+          class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[620px] h-[320px] bg-gradient-to-r from-teal-500/15 via-emerald-400/10 to-amber-500/15 blur-[120px] rounded-full pointer-events-none">
+        </div>
 
-          
-          <div
-            class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#0B2A35]/90 border border-amber-400/35 text-amber-300 text-xs font-semibold uppercase tracking-wider shadow-inner">
-            <span class="w-2 h-2 rounded-full bg-teal-400 pulse-dot"></span>
-            <span id="project-trayecto">PNF en Ingeniería en Informática • Periodo Académico 2026-2027</span>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div class="text-center max-w-4xl mx-auto space-y-5">
+
+
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#0B2A35]/90 border border-amber-400/35 text-amber-300 text-xs font-semibold uppercase tracking-wider shadow-inner">
+              <span class="w-2 h-2 rounded-full bg-teal-400 pulse-dot"></span>
+              <span id="project-trayecto">PNF en Ingeniería en Informática • Periodo Académico 2026-2027</span>
+            </div>
+
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
+              <span id="project-subject"
+                class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-teal-200 to-emerald-400">
+                Diagnóstico Tecnológico e Infraestructura de TI
+              </span>
+            </h1>
+
+
+            <p id="project-title"
+              class="text-base sm:text-xl text-slate-200 font-medium max-w-3xl mx-auto leading-relaxed">
+              Auditoría del Parque Informático, Implementación de Mesa de Ayuda GLPI / RustDesk y Plan de Reemplazo
+              Tecnológico en 4 Sedes
+            </p>
+
+
+            <div class="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-3xl mx-auto">
+
+              <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
+                <span class="block text-2xl sm:text-3xl font-extrabold text-teal-300" id="stat-total-sessions">5</span>
+                <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Fases Didácticas</span>
+              </div>
+
+              <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
+                <span class="block text-2xl sm:text-3xl font-extrabold text-emerald-300">40</span>
+                <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Equipos Auditados</span>
+              </div>
+
+              <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
+                <span class="block text-2xl sm:text-3xl font-extrabold text-amber-300">4 Sedes</span>
+                <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Cobertura
+                  Nacional</span>
+              </div>
+
+              <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
+                <span class="block text-2xl sm:text-3xl font-extrabold text-orange-300">GLPI/Rust</span>
+                <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Soporte TI
+                  Central</span>
+              </div>
+
+            </div>
+
+
+            <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+              <button type="button" onclick="window.navManager.switchSection('inventario')"
+                class="px-6 py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm transition shadow-lg shadow-teal-600/30 flex items-center gap-2">
+                <i class="fa-solid fa-stethoscope"></i>
+                <span>Ver Diagnóstico (40 Equipos)</span>
+              </button>
+              <button type="button" onclick="window.navManager.switchSection('soporte-glpi')"
+                class="px-5 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 text-slate-200 border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
+                <i class="fa-solid fa-headset text-emerald-400"></i>
+                <span>Flujo de Soporte y Fallas</span>
+              </button>
+              <button type="button" onclick="window.navManager.switchSection('sesiones')"
+                class="px-5 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 text-slate-200 border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
+                <i class="fa-solid fa-graduation-cap text-teal-300"></i>
+                <span>Fases Académicas UNETI</span>
+              </button>
+            </div>
+
           </div>
-
-          
-          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
-            <span id="project-subject"
-              class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-teal-200 to-emerald-400">
-              Diagnóstico Tecnológico e Infraestructura de TI
-            </span>
-          </h1>
-
-          
-          <p id="project-title"
-            class="text-base sm:text-xl text-slate-200 font-medium max-w-3xl mx-auto leading-relaxed">
-            Auditoría del Parque Informático, Implementación de Mesa de Ayuda GLPI / RustDesk y Plan de Reemplazo
-            Tecnológico en 4 Sedes
-          </p>
-
-          
-          <div class="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-3xl mx-auto">
-
-            <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
-              <span class="block text-2xl sm:text-3xl font-extrabold text-teal-300" id="stat-total-sessions">5</span>
-              <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Fases Didácticas</span>
-            </div>
-
-            <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
-              <span class="block text-2xl sm:text-3xl font-extrabold text-emerald-300">40</span>
-              <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Equipos Auditados</span>
-            </div>
-
-            <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
-              <span class="block text-2xl sm:text-3xl font-extrabold text-amber-300">4 Sedes</span>
-              <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Cobertura Nacional</span>
-            </div>
-
-            <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
-              <span class="block text-2xl sm:text-3xl font-extrabold text-orange-300">GLPI/Rust</span>
-              <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Soporte TI Central</span>
-            </div>
-
-          </div>
-
-          
-          <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
-            <button type="button" onclick="window.navManager.switchSection('inventario')"
-    class="px-6 py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm transition shadow-lg shadow-teal-600/30 flex items-center gap-2">
-    <i class="fa-solid fa-table-list"></i>
-    <span>Ver Inventario (40 Equipos)</span>
-  </button>
-            <button type="button" onclick="window.navManager.switchSection('soporte-glpi')"
-    class="px-5 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 text-slate-200 border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
-    <i class="fa-solid fa-headset text-emerald-400"></i>
-    <span>Flujo de Soporte y Fallas</span>
-  </button>
-            <button type="button" onclick="window.navManager.switchSection('sesiones')"
-    class="px-5 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 text-slate-200 border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
-    <i class="fa-solid fa-graduation-cap text-teal-300"></i>
-    <span>Fases Académicas UNETI</span>
-  </button>
-          </div>
-
         </div>
       </div>
-    </div>
 
 
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div>
           <span class="text-xs font-semibold text-teal-300 uppercase tracking-wider flex items-center gap-1.5">
-            <i class="fa-solid fa-microchip text-teal-300"></i> Diagnóstico Tecnológico de Campo
+            <i class="fa-solid fa-stethoscope text-teal-300"></i> Diagnóstico Tecnológico de Campo
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mt-1">
-            Inventario Tecnológico Auditado — 40 Equipos (FUNDATUR SOCIAL)
+            Diagnóstico Tecnológico — 40 Equipos (FUNDATUR SOCIAL)
           </h2>
           <p class="text-xs text-slate-400 mt-1.5 max-w-3xl leading-relaxed">
             Muestra representativa auditada en las 4 sedes de la Fundación (Caracas, Maracay, Maracaibo y Puerto La
@@ -1036,7 +1132,7 @@
           </p>
         </div>
 
-        
+
         <div class="flex items-center gap-2 shrink-0">
           <button onclick="window.inventoryUI.openEquipmentFormModal()"
             class="px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-md shadow-teal-600/30">
@@ -1065,7 +1161,8 @@
           <div>
             <span class="text-[10px] font-bold uppercase tracking-wider text-teal-300">Diagnóstico de Campo</span>
             <h3 class="text-white font-bold text-sm mt-0.5">Auditoría de Hardware (FND-01 a FND-40)</h3>
-            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Levantamiento físico de CPU, RAM, almacenamiento y estado operativo en las 4 sedes.</p>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Levantamiento físico de CPU, RAM, almacenamiento y
+              estado operativo en las 4 sedes.</p>
           </div>
         </div>
         <div class="glass-panel rounded-2xl overflow-hidden border border-amber-500/25 flex items-center gap-4 p-3">
@@ -1074,15 +1171,16 @@
           <div>
             <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Convenio de Dotación</span>
             <h3 class="text-white font-bold text-sm mt-0.5">Actualización y Reemplazo Crítico</h3>
-            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Sustitución prioritaria de 18 equipos obsoletos con unidades SSD y ampliación de memoria.</p>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Sustitución prioritaria de 18 equipos obsoletos con
+              unidades SSD y ampliación de memoria.</p>
           </div>
         </div>
       </div>
 
       <div id="inventory-stats-container" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
-        
+
       </div>
-      
+
       <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-slate-800 mb-6">
         <div class="flex items-center justify-between mb-5">
           <h3 class="text-sm font-bold text-white flex items-center gap-2">
@@ -1092,7 +1190,7 @@
           <span class="text-[10px] text-slate-500 uppercase tracking-widest">Actualización en tiempo real</span>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          
+
           <div>
             <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-3">Estado de equipos</p>
             <div class="space-y-3">
@@ -1134,7 +1232,7 @@
               </div>
             </div>
           </div>
-          
+
           <div>
             <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-3">Distribución por sede</p>
             <div class="space-y-2.5">
@@ -1197,12 +1295,12 @@
           </div>
         </div>
       </div>
-      
 
-      
+
+
       <div class="glass-panel p-4 sm:p-5 rounded-2xl border border-slate-800 mb-6 space-y-4">
         <div class="flex flex-col md:flex-row items-center justify-between gap-4">
-          
+
           <div class="relative w-full md:w-80">
             <i
               class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
@@ -1211,13 +1309,13 @@
               class="w-full pl-9 pr-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-teal-500 transition">
           </div>
 
-          
+
           <div id="inventory-status-filters" class="flex flex-wrap items-center gap-2 w-full md:w-auto">
-            
+
           </div>
         </div>
 
-        
+
         <div
           class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
           <div class="flex items-center gap-2 text-slate-400 shrink-0">
@@ -1225,7 +1323,7 @@
             <span class="font-medium">Filtrar por Sede:</span>
           </div>
           <div id="inventory-branch-filters" class="flex flex-wrap items-center gap-2">
-            
+
           </div>
           <div class="text-right">
             <span id="inventory-count-badge"
@@ -1236,7 +1334,7 @@
         </div>
       </div>
 
-      
+
       <div class="glass-panel rounded-2xl border border-slate-800 overflow-hidden shadow-2xl">
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse">
@@ -1253,7 +1351,7 @@
               </tr>
             </thead>
             <tbody id="inventory-table-body" class="divide-y divide-slate-800/40">
-              
+
             </tbody>
           </table>
         </div>
@@ -1279,7 +1377,7 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-800 space-y-4">
           <div class="flex items-center gap-3.5">
             <div
@@ -1311,7 +1409,7 @@
           </div>
         </div>
 
-        
+
         <div class="glass-panel p-6 rounded-2xl border border-slate-800 space-y-4">
           <div class="flex items-center gap-3.5">
             <div
@@ -1344,7 +1442,7 @@
         </div>
       </div>
 
-      
+
       <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 mb-10">
         <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
           <i class="fa-solid fa-stopwatch text-amber-300"></i> Niveles de Prioridad y Tiempos Máximos de Respuesta
@@ -1385,7 +1483,7 @@
         </div>
       </div>
 
-      
+
       <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800">
         <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
           <i class="fa-solid fa-arrows-split-up-and-left text-teal-300"></i> Flujo Operativo de Atención al Usuario (5
@@ -1447,19 +1545,23 @@
     </section>
 
     <!-- Sección de Habilidades Blandas y Atención al Usuario en Soporte TI -->
-    <section id="habilidades-blandas" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-b border-slate-800/60 hidden">
+    <section id="habilidades-blandas"
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-b border-slate-800/60 hidden">
 
       <!-- Encabezado de la sección -->
       <div class="text-center max-w-3xl mx-auto mb-10">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-semibold mb-3">
-          <i class="fa-solid fa-handshake-angle" aria-hidden="true"></i>
-          <span>COMPETENCIAS HUMANAS EN SOPORTE TÉCNICO</span>
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-semibold mb-3">
+          <i class="fa-solid fa-brain" aria-hidden="true"></i>
+          <span>COMPETENCIAS HUMANAS Y TÉCNICAS EN SOPORTE TI</span>
         </div>
         <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
-          Habilidades Blandas y Atención al Usuario
+          Habilidades Blandas y Técnicas
         </h2>
         <p class="text-slate-400 text-sm mt-2 leading-relaxed">
-          La excelencia técnica en FUNDATUR SOCIAL se complementa con un trato humano, respetuoso y empático. Un problema técnico se resuelve mejor cuando el usuario se siente escuchado, comprendido y acompañado.
+          La excelencia técnica en FUNDATUR SOCIAL combina la empatía y la comunicación asertiva con el dominio técnico
+          riguroso (reemplazo de SSD, ampliación de RAM y solución de fallas críticas) para asegurar la operatividad de
+          los equipos.
         </p>
       </div>
 
@@ -1471,7 +1573,8 @@
           </div>
           <h3 class="text-white font-bold text-sm">1. Comunicación Asertiva</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            Expresar ideas y requerimientos de forma clara, directa y respetuosa, adaptando el mensaje al nivel técnico del usuario.
+            Expresar ideas y requerimientos de forma clara, directa y respetuosa, adaptando el mensaje al nivel técnico
+            del usuario.
           </p>
         </div>
 
@@ -1481,7 +1584,8 @@
           </div>
           <h3 class="text-white font-bold text-sm">2. Escucha Activa</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            Prestar atención total sin interrumpir al usuario mientras explica su falla. Parafrasear lo entendido para confirmar el síntoma real antes de diagnosticar.
+            Prestar atención total sin interrumpir al usuario mientras explica su falla. Parafrasear lo entendido para
+            confirmar el síntoma real antes de diagnosticar.
           </p>
         </div>
 
@@ -1491,7 +1595,8 @@
           </div>
           <h3 class="text-white font-bold text-sm">3. Empatía y Paciencia</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            Ponerse en el lugar de quien tiene su trabajo detenido. Recordar que no todos los usuarios dominan términos informáticos y nunca hacerlos sentir culpables.
+            Ponerse en el lugar de quien tiene su trabajo detenido. Recordar que no todos los usuarios dominan términos
+            informáticos y nunca hacerlos sentir culpables.
           </p>
         </div>
 
@@ -1501,7 +1606,8 @@
           </div>
           <h3 class="text-white font-bold text-sm">4. Inteligencia Emocional</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            Mantener la calma ante usuarios estresados o apurados. No tomar los reclamos de forma personal y responder con serenidad para desescalar la tensión.
+            Mantener la calma ante usuarios estresados o apurados. No tomar los reclamos de forma personal y responder
+            con serenidad para desescalar la tensión.
           </p>
         </div>
 
@@ -1511,7 +1617,8 @@
           </div>
           <h3 class="text-white font-bold text-sm">5. Resolución Colaborativa</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            Involucrar al usuario como aliado durante la solución, explicándole qué se está haciendo y dándole consejos breves para prevenir fallas futuras.
+            Involucrar al usuario como aliado durante la solución, explicándole qué se está haciendo y dándole consejos
+            breves para prevenir fallas futuras.
           </p>
         </div>
 
@@ -1521,7 +1628,8 @@
           </div>
           <h3 class="text-white font-bold text-sm">6. Seguimiento Responsable</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            Cumplir con los tiempos prometidos, informar avances si la reparación tarda más de lo esperado y confirmar que el usuario quedó satisfecho al cerrar.
+            Cumplir con los tiempos prometidos, informar avances si la reparación tarda más de lo esperado y confirmar
+            que el usuario quedó satisfecho al cerrar.
           </p>
         </div>
       </div>
@@ -1534,38 +1642,44 @@
         </h3>
         <div class="grid grid-cols-1 md:grid-cols-5 gap-4 text-xs">
           <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
-            <span class="w-6 h-6 rounded-full bg-amber-600 text-white font-bold flex items-center justify-center text-[11px]">1</span>
+            <span
+              class="w-6 h-6 rounded-full bg-amber-600 text-white font-bold flex items-center justify-center text-[11px]">1</span>
             <h4 class="font-bold text-white">Saludo Cordial</h4>
             <p class="text-slate-400 text-[11px] leading-relaxed">
               Saludar por su nombre, identificarse cordialmente y mostrar disposición inmediata para ayudar.
             </p>
           </div>
           <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
-            <span class="w-6 h-6 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-[11px]">2</span>
+            <span
+              class="w-6 h-6 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-[11px]">2</span>
             <h4 class="font-bold text-white">Escucha Activa</h4>
             <p class="text-slate-400 text-[11px] leading-relaxed">
               Dejar que describa el problema completo sin interrupciones y validar su requerimiento técnico.
             </p>
           </div>
           <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
-            <span class="w-6 h-6 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-[11px]">3</span>
+            <span
+              class="w-6 h-6 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-[11px]">3</span>
             <h4 class="font-bold text-white">Lenguaje Claro</h4>
             <p class="text-slate-400 text-[11px] leading-relaxed">
               Explicar causas y soluciones sin tecnicismos ni jerga compleja. Usar palabras sencillas.
             </p>
           </div>
           <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
-            <span class="w-6 h-6 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center text-[11px]">4</span>
+            <span
+              class="w-6 h-6 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center text-[11px]">4</span>
             <h4 class="font-bold text-white">Transparencia en Tiempos</h4>
             <p class="text-slate-400 text-[11px] leading-relaxed">
               Informar plazos de resolución honestos según SLA y notificar cualquier eventualidad o retraso.
             </p>
           </div>
           <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
-            <span class="w-6 h-6 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-[11px]">5</span>
+            <span
+              class="w-6 h-6 rounded-full bg-teal-600 text-white font-bold flex items-center justify-center text-[11px]">5</span>
             <h4 class="font-bold text-white">Cierre y Confirmación</h4>
             <p class="text-slate-400 text-[11px] leading-relaxed">
-              Verificar con el usuario que el servicio o equipo funciona correctamente antes de cerrar el ticket en GLPI.
+              Verificar con el usuario que el servicio o equipo funciona correctamente antes de cerrar el ticket en
+              GLPI.
             </p>
           </div>
         </div>
@@ -1583,19 +1697,22 @@
             <div class="p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
               <h4 class="font-bold text-amber-300 mb-1">Usuario Molesto / Desescalada</h4>
               <p class="text-slate-400 leading-relaxed">
-                Mantener un tono calmado. Escuchar activamente sin interrumpir, reconocer su frustración con empatía y enfocar el diálogo en la solución práctica.
+                Mantener un tono calmado. Escuchar activamente sin interrumpir, reconocer su frustración con empatía y
+                enfocar el diálogo en la solución práctica.
               </p>
             </div>
             <div class="p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
               <h4 class="font-bold text-emerald-300 mb-1">Usuario Sin Experiencia Técnica</h4>
               <p class="text-slate-400 leading-relaxed">
-                Guiar paso a paso con referencias simples y visuales. Evitar tecnicismos o acrónimos complejos y mantener la paciencia en todo momento.
+                Guiar paso a paso con referencias simples y visuales. Evitar tecnicismos o acrónimos complejos y
+                mantener la paciencia en todo momento.
               </p>
             </div>
             <div class="p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
               <h4 class="font-bold text-purple-300 mb-1">Múltiples Urgencias Simultáneas</h4>
               <p class="text-slate-400 leading-relaxed">
-                Priorizar con base al impacto operativo, comunicarse de inmediato indicando tiempos estimados de respuesta y mantener informados a los afectados.
+                Priorizar con base al impacto operativo, comunicarse de inmediato indicando tiempos estimados de
+                respuesta y mantener informados a los afectados.
               </p>
             </div>
           </div>
@@ -1609,43 +1726,84 @@
           </h3>
           <div class="space-y-2.5 text-xs">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-3 rounded-xl bg-slate-900/70 border border-slate-800">
-              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Eso ya te lo expliqué ayer.&rdquo;</div>
-              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;Con gusto lo repasamos juntos paso a paso.&rdquo;</div>
+              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Eso ya te lo
+                expliqué ayer.&rdquo;</div>
+              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;Con gusto
+                lo repasamos juntos paso a paso.&rdquo;</div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-3 rounded-xl bg-slate-900/70 border border-slate-800">
-              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Tu computadora no sirve.&rdquo;</div>
-              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;Detectamos una falla en el disco; vamos a resolverlo.&rdquo;</div>
+              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Tu computadora
+                no sirve.&rdquo;</div>
+              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;Detectamos
+                una falla en el disco; vamos a resolverlo.&rdquo;</div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-3 rounded-xl bg-slate-900/70 border border-slate-800">
-              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;No sé cuándo estará listo.&rdquo;</div>
-              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;En 30 minutos te doy un avance por GLPI o llamada.&rdquo;</div>
+              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;No sé cuándo
+                estará listo.&rdquo;</div>
+              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;En 30
+                minutos te doy un avance por GLPI o llamada.&rdquo;</div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-3 rounded-xl bg-slate-900/70 border border-slate-800">
-              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Hiciste algo mal y lo dañaste.&rdquo;</div>
-              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;Es un fallo común; te muestro cómo evitarlo.&rdquo;</div>
+              <div class="text-rose-300"><i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i> &ldquo;Hiciste algo
+                mal y lo dañaste.&rdquo;</div>
+              <div class="text-emerald-300"><i class="fa-solid fa-check mr-1" aria-hidden="true"></i> &ldquo;Es un fallo
+                común; te muestro cómo evitarlo.&rdquo;</div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Aplicación Operativa en GLPI y RustDesk -->
-      <div class="glass-panel rounded-2xl p-6 border border-amber-500/20 bg-amber-950/10">
-        <h3 class="text-base font-bold text-white mb-3 flex items-center gap-2">
-          <i class="fa-solid fa-headset text-amber-400" aria-hidden="true"></i>
-          <span>Aplicación en GLPI y Soporte Remoto RustDesk</span>
+      <!-- Habilidades Técnicas Específicas para Diagnóstico y Reparación -->
+      <div class="glass-panel rounded-2xl p-6 sm:p-8 border border-teal-500/30 bg-teal-950/10 mb-10">
+        <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-screwdriver-wrench text-teal-400" aria-hidden="true"></i>
+          <span>Habilidades Técnicas para la Resolución de Fallas en Equipos</span>
         </h3>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
-          <div class="p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
-            <strong class="text-white block mb-1">Pedir Autorización previa</strong>
-            Antes de iniciar una conexión remota vía RustDesk, solicitar permiso explícito al usuario y notificar la intervención de forma transparente.
+        <p class="text-slate-300 text-xs mb-6 leading-relaxed">
+          Para atender los problemas críticos identificados en el diagnóstico de los 40 equipos del parque informático,
+          el equipo técnico aplica competencias especializadas de hardware y software:
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
+            <div class="w-8 h-8 rounded-lg bg-teal-500/15 text-teal-400 flex items-center justify-center text-base">
+              <i class="fa-solid fa-hard-drive"></i>
+            </div>
+            <h4 class="font-bold text-white">Sustitución y Migración de SSD</h4>
+            <p class="text-slate-400 text-[11px] leading-relaxed">
+              Reemplazo de discos mecánicos obsoletos por unidades de estado sólido (SSD SATA/NVMe), mejorando el
+              rendimiento de arranque en más de 300%.
+            </p>
           </div>
-          <div class="p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
-            <strong class="text-white block mb-1">Explicar Acciones en tiempo real</strong>
-            Informar de forma concisa cada paso o configuración que se ejecuta en la pantalla del usuario para transmitir seguridad y confianza.
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
+            <div
+              class="w-8 h-8 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-base">
+              <i class="fa-solid fa-memory"></i>
+            </div>
+            <h4 class="font-bold text-white">Ampliación de Memoria RAM</h4>
+            <p class="text-slate-400 text-[11px] leading-relaxed">
+              Diagnóstico de cuellos de botella por RAM insuficiente y expansión a 8GB/16GB DDR3/DDR4 para soportar
+              multitarea fluida en las oficinas.
+            </p>
           </div>
-          <div class="p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
-            <strong class="text-white block mb-1">Garantizar Privacidad</strong>
-            Proteger la confidencialidad de la información personal, solicitar el cierre de documentos sensibles y mantener rigor ético en GLPI y sesiones remotas.
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
+            <div class="w-8 h-8 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center text-base">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h4 class="font-bold text-white">Diagnóstico de Tarjeta Madre y Fuente</h4>
+            <p class="text-slate-400 text-[11px] leading-relaxed">
+              Pruebas con multímetro, revisión de condensadores abombados, limpieza de zócalos y verificación de
+              voltajes estables en fuente de poder.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 space-y-2">
+            <div class="w-8 h-8 rounded-lg bg-purple-500/15 text-purple-400 flex items-center justify-center text-base">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h4 class="font-bold text-white">Optimización y Redes</h4>
+            <p class="text-slate-400 text-[11px] leading-relaxed">
+              Instalación limpia de sistemas operativos, control de controladores (drivers), configuración de red local
+              y soporte remoto seguro.
+            </p>
           </div>
         </div>
       </div>
@@ -1655,264 +1813,319 @@
     <!-- Fases académicas -->
     <section id="sesiones" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 hidden">
 
-        
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
-          <div>
-            <h2 class="text-2xl font-black text-white tracking-tight flex items-center gap-2.5">
-              <i class="fa-solid fa-graduation-cap text-teal-300"></i>
-              <span>Módulos y Sesiones Didácticas del Proyecto</span>
-            </h2>
-            <p class="text-xs text-slate-400 mt-1">
-              Recorre el desarrollo metodológico del proyecto socio tecnológico de FUNDATUR SOCIAL en UNETI.
-            </p>
-          </div>
 
-          
-          <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
-            <div class="relative flex-1 md:w-64">
-              <i
-                class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
-              <input type="text" id="search-input" placeholder="Buscar por fase, informe..."
-                class="w-full pl-9 pr-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-teal-500 transition">
-            </div>
-
-            
-            <div class="inline-flex rounded-xl bg-slate-900 border border-slate-800 p-1">
-              <button id="btn-view-cards" onclick="window.ui.switchView('cards')"
-                class="px-3 py-1 rounded-lg text-xs font-semibold bg-teal-600 text-white transition flex items-center gap-1.5"
-                title="Vista en tarjetas desplegables">
-                <i class="fa-solid fa-table-cells-large"></i>
-                <span class="hidden sm:inline">Tarjetas</span>
-              </button>
-              <button id="btn-view-timeline" onclick="window.ui.switchView('timeline')"
-                class="px-3 py-1 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition flex items-center gap-1.5"
-                title="Vista en línea de tiempo (Cronograma de 16 semanas)">
-                <i class="fa-solid fa-timeline"></i>
-                <span class="hidden sm:inline">Cronograma</span>
-              </button>
-            </div>
-
-            
-            <button onclick="window.print()"
-              class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-medium transition flex items-center gap-1.5"
-              title="Imprimir o exportar ficha de evaluación en PDF">
-              <i class="fa-solid fa-print text-teal-300"></i>
-              <span class="hidden sm:inline">Imprimir Ficha</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Ilustraciones alusivas de Fases Académicas (compactas) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-          <div class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 flex items-center gap-4 p-3">
-            <img src="assets/fases-metodologia.svg" alt="Cronograma Metodológico Fases I a V"
-              class="w-36 h-24 object-cover rounded-xl shrink-0 border border-teal-800/40" loading="lazy" />
-            <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-teal-300">Ruta Metodológica</span>
-              <h3 class="text-white font-bold text-sm mt-0.5">Fases I–V (16 Semanas)</h3>
-              <p class="text-slate-400 text-xs mt-1 leading-relaxed">Seguimiento paso a paso desde el diagnóstico inicial hasta el tomo final.</p>
-            </div>
-          </div>
-          <div class="glass-panel rounded-2xl overflow-hidden border border-amber-500/25 flex items-center gap-4 p-3">
-            <img src="assets/fases-documentacion.svg" alt="Evidencias y Documentación en Google Drive"
-              class="w-36 h-24 object-cover rounded-xl shrink-0 border border-amber-800/40" loading="lazy" />
-            <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Evidencias Digitales</span>
-              <h3 class="text-white font-bold text-sm mt-0.5">Informes, Matrices y Láminas</h3>
-              <p class="text-slate-400 text-xs mt-1 leading-relaxed">Documentos técnicos, hojas de costos y presentaciones enlazadas en la nube.</p>
-            </div>
-          </div>
-        </div>
-
-        <div id="filter-pills-container"
-          class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 scrollbar-none text-xs">
-          
-        </div>
-
-        
-        <div id="sessions-container" class="space-y-6">
-          
-        </div>
-
-      </section>
-
-      <!-- Guía Drive -->
-      <section id="drive-guide" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800/60 hidden">
-        <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800">
-          <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 mb-6">
-            <div class="space-y-1">
-              <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
-                <i class="fa-brands fa-google-drive text-emerald-400"></i>
-                Arquitectura de Almacenamiento en la Nube
-              </span>
-              <h3 class="text-xl sm:text-2xl font-bold text-white">
-                ¿Cómo funciona la integración con Google Drive en esta plataforma?
-              </h3>
-            </div>
-            <button id="btn-test-drive-guide" onclick="window.ui.testDriveUrl()"
-              class="hidden px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition shrink-0 items-center gap-2">
-              <i class="fa-solid fa-circle-check text-teal-300"></i>
-              <span>Verificador de URLs Drive</span>
-            </button>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
-            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-2">
-              <div class="w-8 h-8 rounded-lg bg-teal-950 flex items-center justify-center text-teal-300 text-sm">
-                <i class="fa-solid fa-lock-open"></i>
-              </div>
-              <h4 class="font-bold text-slate-100">1. Permisos del Archivo</h4>
-              <p class="text-slate-400 leading-relaxed">
-                En Google Drive, haz clic derecho sobre el archivo o carpeta &gt; <strong>Compartir</strong> &gt;
-                Cambiar
-                acceso general a <strong>"Cualquier persona con el enlace (Lector)"</strong>.
-              </p>
-            </div>
-
-            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-2">
-              <div class="w-8 h-8 rounded-lg bg-emerald-950 flex items-center justify-center text-emerald-400 text-sm">
-                <i class="fa-solid fa-wand-magic-sparkles"></i>
-              </div>
-              <h4 class="font-bold text-slate-100">2. Normalización Automática</h4>
-              <p class="text-slate-400 leading-relaxed">
-                Pega cualquier formato de URL de Drive. El motor interno de JavaScript extrae automáticamente el <code
-                  class="text-teal-200 bg-slate-800 px-1 py-0.5 rounded">FILE_ID</code> y genera la vista embebida y
-                descarga limpia.
-              </p>
-            </div>
-
-            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-2">
-              <div class="w-8 h-8 rounded-lg bg-purple-950 flex items-center justify-center text-purple-400 text-sm">
-                <i class="fa-solid fa-play"></i>
-              </div>
-              <h4 class="font-bold text-slate-100">3. Reproductor / Visor Sin Salir</h4>
-              <p class="text-slate-400 leading-relaxed">
-                Tanto el jurado como los estudiantes pueden reproducir videos en alta definición o leer tomos en PDF
-                directamente desde el modal incorporado, o descargarlos con un clic.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Equipo y jurado -->
-      <section id="equipo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800/60 hidden">
-        <div class="text-center max-w-2xl mx-auto mb-10">
-          <span
-            class="text-xs font-semibold text-teal-300 uppercase tracking-wider flex items-center justify-center gap-1.5">
-            <i class="fa-solid fa-users-gear text-teal-300"></i> Ficha Técnica del Proyecto Socio Tecnológico
-          </span>
-          <h3 class="text-2xl sm:text-3xl font-black text-white mt-1">Equipo de Tecnología y Jurado Evaluador</h3>
-          <p class="text-xs text-slate-400 mt-2">
-            Responsables de la administración de TI en FUNDATUR SOCIAL y cuerpo docente evaluador de la UNETI.
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl font-black text-white tracking-tight flex items-center gap-2.5">
+            <i class="fa-solid fa-graduation-cap text-teal-300"></i>
+            <span>Módulos y Sesiones Didácticas del Proyecto</span>
+          </h2>
+          <p class="text-xs text-slate-400 mt-1">
+            Recorre el desarrollo metodológico del proyecto socio tecnológico de FUNDATUR SOCIAL en UNETI.
           </p>
         </div>
 
-        <!-- Ilustraciones alusivas de Equipo y Jurado (compactas) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-6xl mx-auto mb-8">
-          <div class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 flex items-center gap-4 p-3">
-            <img src="assets/equipo-ti.svg" alt="Equipo de Ingeniería y Soporte TI"
-              class="w-36 h-24 object-cover rounded-xl shrink-0 border border-teal-800/40" loading="lazy" />
-            <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-teal-300">Talento Técnico</span>
-              <h4 class="text-white font-bold text-sm mt-0.5">Autores & Soporte Operativo TI</h4>
-              <p class="text-slate-400 text-xs mt-1 leading-relaxed">Gestión de arquitectura, mesa de ayuda GLPI y asistencia remota en 4 sedes.</p>
+
+        <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+          <div class="relative flex-1 md:w-64">
+            <i
+              class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            <input type="text" id="search-input" placeholder="Buscar por fase, informe..."
+              class="w-full pl-9 pr-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-teal-500 transition">
+          </div>
+
+
+          <div class="inline-flex rounded-xl bg-slate-900 border border-slate-800 p-1">
+            <button id="btn-view-cards" onclick="window.ui.switchView('cards')"
+              class="px-3 py-1 rounded-lg text-xs font-semibold bg-teal-600 text-white transition flex items-center gap-1.5"
+              title="Vista en tarjetas desplegables">
+              <i class="fa-solid fa-table-cells-large"></i>
+              <span class="hidden sm:inline">Tarjetas</span>
+            </button>
+            <button id="btn-view-timeline" onclick="window.ui.switchView('timeline')"
+              class="px-3 py-1 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition flex items-center gap-1.5"
+              title="Vista en línea de tiempo (Cronograma de 16 semanas)">
+              <i class="fa-solid fa-timeline"></i>
+              <span class="hidden sm:inline">Cronograma</span>
+            </button>
+          </div>
+
+
+          <button onclick="window.print()"
+            class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-medium transition flex items-center gap-1.5"
+            title="Imprimir o exportar ficha de evaluación en PDF">
+            <i class="fa-solid fa-print text-teal-300"></i>
+            <span class="hidden sm:inline">Imprimir Ficha</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Ilustraciones alusivas de Fases Académicas (compactas) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 flex items-center gap-4 p-3">
+          <img src="assets/fases-metodologia.svg" alt="Cronograma Metodológico Fases I a V"
+            class="w-36 h-24 object-cover rounded-xl shrink-0 border border-teal-800/40" loading="lazy" />
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-teal-300">Ruta Metodológica</span>
+            <h3 class="text-white font-bold text-sm mt-0.5">Fases I–V (16 Semanas)</h3>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Seguimiento paso a paso desde el diagnóstico inicial
+              hasta el tomo final.</p>
+          </div>
+        </div>
+        <div class="glass-panel rounded-2xl overflow-hidden border border-amber-500/25 flex items-center gap-4 p-3">
+          <img src="assets/fases-documentacion.svg" alt="Evidencias y Documentación en Google Drive"
+            class="w-36 h-24 object-cover rounded-xl shrink-0 border border-amber-800/40" loading="lazy" />
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Evidencias Digitales</span>
+            <h3 class="text-white font-bold text-sm mt-0.5">Informes, Matrices y Láminas</h3>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Documentos técnicos, hojas de costos y presentaciones
+              enlazadas en la nube.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="filter-pills-container" class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 scrollbar-none text-xs">
+
+      </div>
+
+
+      <div id="sessions-container" class="space-y-6">
+
+      </div>
+
+    </section>
+
+    <!-- Guía Drive -->
+    <section id="drive-guide" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800/60 hidden">
+      <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 mb-6">
+          <div class="space-y-1">
+            <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-brands fa-google-drive text-emerald-400"></i>
+              Arquitectura de Almacenamiento en la Nube
+            </span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white">
+              ¿Cómo funciona la integración con Google Drive en esta plataforma?
+            </h3>
+          </div>
+          <button id="btn-test-drive-guide" onclick="window.ui.testDriveUrl()"
+            class="hidden px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition shrink-0 items-center gap-2">
+            <i class="fa-solid fa-circle-check text-teal-300"></i>
+            <span>Verificador de URLs Drive</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
+          <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-2">
+            <div class="w-8 h-8 rounded-lg bg-teal-950 flex items-center justify-center text-teal-300 text-sm">
+              <i class="fa-solid fa-lock-open"></i>
+            </div>
+            <h4 class="font-bold text-slate-100">1. Permisos del Archivo</h4>
+            <p class="text-slate-400 leading-relaxed">
+              En Google Drive, haz clic derecho sobre el archivo o carpeta &gt; <strong>Compartir</strong> &gt;
+              Cambiar
+              acceso general a <strong>"Cualquier persona con el enlace (Lector)"</strong>.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-2">
+            <div class="w-8 h-8 rounded-lg bg-emerald-950 flex items-center justify-center text-emerald-400 text-sm">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h4 class="font-bold text-slate-100">2. Normalización Automática</h4>
+            <p class="text-slate-400 leading-relaxed">
+              Pega cualquier formato de URL de Drive. El motor interno de JavaScript extrae automáticamente el <code
+                class="text-teal-200 bg-slate-800 px-1 py-0.5 rounded">FILE_ID</code> y genera la vista embebida y
+              descarga limpia.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-2">
+            <div class="w-8 h-8 rounded-lg bg-purple-950 flex items-center justify-center text-purple-400 text-sm">
+              <i class="fa-solid fa-play"></i>
+            </div>
+            <h4 class="font-bold text-slate-100">3. Reproductor / Visor Sin Salir</h4>
+            <p class="text-slate-400 leading-relaxed">
+              Tanto el jurado como los estudiantes pueden reproducir videos en alta definición o leer tomos en PDF
+              directamente desde el modal incorporado, o descargarlos con un clic.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipo y jurado -->
+    <section id="equipo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800/60 hidden">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span
+          class="text-xs font-semibold text-teal-300 uppercase tracking-wider flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-users-gear text-teal-300"></i> Ficha Técnica del Proyecto Socio Tecnológico
+        </span>
+        <h3 class="text-2xl sm:text-3xl font-black text-white mt-1">Equipo de Tecnología y Jurado Evaluador</h3>
+        <p class="text-xs text-slate-400 mt-2">
+          Responsables de la administración de TI en FUNDATUR SOCIAL y cuerpo docente evaluador de la UNETI.
+        </p>
+      </div>
+
+      <!-- Ilustraciones alusivas de Equipo y Jurado (compactas) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-6xl mx-auto mb-8">
+        <div class="glass-panel rounded-2xl overflow-hidden border border-teal-500/25 flex items-center gap-4 p-3">
+          <img src="assets/equipo-ti.svg" alt="Equipo de Ingeniería y Soporte TI"
+            class="w-36 h-24 object-cover rounded-xl shrink-0 border border-teal-800/40" loading="lazy" />
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-teal-300">Talento Técnico</span>
+            <h4 class="text-white font-bold text-sm mt-0.5">Autores & Soporte Operativo TI</h4>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Gestión de arquitectura, mesa de ayuda GLPI y
+              asistencia remota en 4 sedes.</p>
+          </div>
+        </div>
+        <div class="glass-panel rounded-2xl overflow-hidden border border-amber-500/25 flex items-center gap-4 p-3">
+          <img src="assets/equipo-jurado.svg" alt="Tutoría Académica y Jurado Evaluador UNETI"
+            class="w-36 h-24 object-cover rounded-xl shrink-0 border border-amber-800/40" loading="lazy" />
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Evaluación UNETI</span>
+            <h4 class="text-white font-bold text-sm mt-0.5">Tutoría y Jurado Calificador</h4>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">Acompañamiento metodológico y validación académica
+              del Proyecto Socio Tecnológico.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+
+
+        <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between space-y-6">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800/80 mb-5">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-teal-950/90 border border-teal-800/60 flex items-center justify-center text-teal-300">
+                  <i class="fa-solid fa-user-gear text-base"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-base">Departamento de Tecnología (TI)</h4>
+                  <p class="text-[11px] text-slate-400">Autores del Proyecto / Soporte Operativo</p>
+                </div>
+              </div>
+              <button id="btn-add-student" onclick="window.ui.openStudentModal()"
+                class="hidden px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition items-center gap-1.5 shadow-sm shadow-teal-600/30"
+                title="Agregar nuevo integrante estudiante (Requiere Administrador)">
+                <i class="fa-solid fa-user-plus text-[11px]"></i>
+                <span>Agregar Integrante</span>
+              </button>
+            </div>
+
+
+            <div id="students-container" class="space-y-3.5">
+
             </div>
           </div>
-          <div class="glass-panel rounded-2xl overflow-hidden border border-amber-500/25 flex items-center gap-4 p-3">
-            <img src="assets/equipo-jurado.svg" alt="Tutoría Académica y Jurado Evaluador UNETI"
-              class="w-36 h-24 object-cover rounded-xl shrink-0 border border-amber-800/40" loading="lazy" />
-            <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Evaluación UNETI</span>
-              <h4 class="text-white font-bold text-sm mt-0.5">Tutoría y Jurado Calificador</h4>
-              <p class="text-slate-400 text-xs mt-1 leading-relaxed">Acompañamiento metodológico y validación académica del Proyecto Socio Tecnológico.</p>
-            </div>
+
+          <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
+            <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle text-[7px] text-emerald-400"></i>
+              FUNDATUR SOCIAL • Soporte Nacional</span>
+            <span class="text-amber-300 font-semibold" id="students-count-badge">2 Integrantes</span>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
 
-          
-          <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between space-y-6">
-            <div>
-              <div class="flex items-center justify-between pb-4 border-b border-slate-800/80 mb-5">
-                <div class="flex items-center gap-3">
-                  <div
-                    class="w-10 h-10 rounded-xl bg-teal-950/90 border border-teal-800/60 flex items-center justify-center text-teal-300">
-                    <i class="fa-solid fa-user-gear text-base"></i>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-white text-base">Departamento de Tecnología (TI)</h4>
-                    <p class="text-[11px] text-slate-400">Autores del Proyecto / Soporte Operativo</p>
-                  </div>
+        <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between space-y-6">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800/80 mb-5">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-teal-950/90 border border-teal-800/60 flex items-center justify-center text-teal-300">
+                  <i class="fa-solid fa-chalkboard-user text-base"></i>
                 </div>
-                <button id="btn-add-student" onclick="window.ui.openStudentModal()"
-                  class="hidden px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition items-center gap-1.5 shadow-sm shadow-teal-600/30"
-                  title="Agregar nuevo integrante estudiante (Requiere Administrador)">
-                  <i class="fa-solid fa-user-plus text-[11px]"></i>
-                  <span>Agregar Integrante</span>
-                </button>
+                <div>
+                  <h4 class="font-bold text-white text-base">Asesoría Académica y Jurado</h4>
+                  <p class="text-[11px] text-slate-400">Tutor de Proyecto y Comité Evaluador UNETI</p>
+                </div>
               </div>
-
-              
-              <div id="students-container" class="space-y-3.5">
-                
-              </div>
+              <button id="btn-add-jury" onclick="window.ui.openJuryModal()"
+                class="hidden px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition items-center gap-1.5 shadow-sm shadow-teal-600/30"
+                title="Agregar nuevo profesor o jurado (Requiere Administrador)">
+                <i class="fa-solid fa-user-tie text-[11px]"></i>
+                <span>Agregar Profesor / Jurado</span>
+              </button>
             </div>
 
-            <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
-              <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle text-[7px] text-emerald-400"></i>
-                FUNDATUR SOCIAL • Soporte Nacional</span>
-              <span class="text-amber-300 font-semibold" id="students-count-badge">2 Integrantes</span>
+
+            <div id="jury-container" class="space-y-3.5">
+
             </div>
           </div>
 
-          
-          <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between space-y-6">
-            <div>
-              <div class="flex items-center justify-between pb-4 border-b border-slate-800/80 mb-5">
-                <div class="flex items-center gap-3">
-                  <div
-                    class="w-10 h-10 rounded-xl bg-teal-950/90 border border-teal-800/60 flex items-center justify-center text-teal-300">
-                    <i class="fa-solid fa-chalkboard-user text-base"></i>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-white text-base">Asesoría Académica y Jurado</h4>
-                    <p class="text-[11px] text-slate-400">Tutor de Proyecto y Comité Evaluador UNETI</p>
-                  </div>
-                </div>
-                <button id="btn-add-jury" onclick="window.ui.openJuryModal()"
-                  class="hidden px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition items-center gap-1.5 shadow-sm shadow-teal-600/30"
-                  title="Agregar nuevo profesor o jurado (Requiere Administrador)">
-                  <i class="fa-solid fa-user-tie text-[11px]"></i>
-                  <span>Agregar Profesor / Jurado</span>
-                </button>
-              </div>
-
-              
-              <div id="jury-container" class="space-y-3.5">
-                
-              </div>
-            </div>
-
-            <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
-              <span class="flex items-center gap-1.5"><i
-                  class="fa-solid fa-building-columns text-[10px] text-amber-300"></i> UNETI • Caracas,
-                Venezuela</span>
-              <span class="text-amber-300 font-semibold" id="jury-count-badge">2 Docentes</span>
-            </div>
+          <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
+            <span class="flex items-center gap-1.5"><i
+                class="fa-solid fa-building-columns text-[10px] text-amber-300"></i> UNETI • Caracas,
+              Venezuela</span>
+            <span class="text-amber-300 font-semibold" id="jury-count-badge">2 Docentes</span>
           </div>
-
         </div>
-      </section>
+
+      </div>
+    </section>
 
   </main>
 
   <!-- Footer -->
   <footer class="bg-slate-950 border-t border-slate-800/80 py-10 text-xs text-slate-400">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
+      <!-- Ficha Integrantes e Investigadores (Movido al pie de página) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-2 pb-6 border-b border-slate-800/80 text-left">
+        <!-- Talento Técnico / Autores -->
+        <div class="glass-panel p-5 rounded-2xl border border-slate-800/80 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between pb-3 border-b border-slate-800/80 mb-3">
+              <div class="flex items-center gap-2.5">
+                <div
+                  class="w-8 h-8 rounded-lg bg-teal-950/90 border border-teal-800/60 flex items-center justify-center text-teal-300">
+                  <i class="fa-solid fa-user-gear text-sm"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-sm">Departamento de Tecnología (TI)</h4>
+                  <p class="text-[10px] text-slate-400">Autores del Proyecto / Soporte Operativo</p>
+                </div>
+              </div>
+            </div>
+            <div id="students-container" class="space-y-2.5"></div>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 flex items-center justify-between text-[10px] text-slate-400">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-laptop-code text-teal-300"></i> FUNDATUR SOCIAL
+              • Soporte 4 Sedes</span>
+            <span class="text-teal-300 font-semibold" id="student-count-badge">Autores TI</span>
+          </div>
+        </div>
+
+        <!-- Tutoría y Jurado -->
+        <div class="glass-panel p-5 rounded-2xl border border-slate-800/80 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between pb-3 border-b border-slate-800/80 mb-3">
+              <div class="flex items-center gap-2.5">
+                <div
+                  class="w-8 h-8 rounded-lg bg-amber-950/90 border border-amber-800/60 flex items-center justify-center text-amber-300">
+                  <i class="fa-solid fa-user-tie text-sm"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-sm">Asesoría Académica y Jurado</h4>
+                  <p class="text-[10px] text-slate-400">Tutor de Proyecto y Comité Evaluador UNETI</p>
+                </div>
+              </div>
+            </div>
+            <div id="jury-container" class="space-y-2.5"></div>
+          </div>
+          <div class="pt-2 border-t border-slate-800/60 flex items-center justify-between text-[10px] text-slate-400">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-building-columns text-amber-300"></i> UNETI •
+              Caracas, Venezuela</span>
+            <span class="text-amber-300 font-semibold" id="jury-count-badge">Docentes</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Datos institucionales de cierre -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
         <div class="flex items-center gap-3.5">
           <img src="assets/logo-uneti.png" alt="UNETI Logo"
             class="h-12 w-auto object-contain rounded-xl bg-white p-1 shadow-md" />
@@ -1931,13 +2144,14 @@
             <span>Acceso Administrativo</span>
           </button>
         </div>
-
       </div>
+
     </div>
   </footer>
 
   <!-- Modal ficha equipo -->
-  <div id="equipment-detail-modal" onclick="if (event.target === this) window.inventoryUI.closeEquipmentModal()" class="modal-backdrop fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+  <div id="equipment-detail-modal" onclick="if (event.target === this) window.inventoryUI.closeEquipmentModal()"
+    class="modal-backdrop fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
     <div
       class="modal-container glass-panel w-full max-w-2xl rounded-2xl border border-slate-700 bg-slate-950 p-6 space-y-5 max-h-[92vh] overflow-y-auto">
       <div class="flex items-center justify-between border-b border-slate-800 pb-4">
@@ -2018,8 +2232,7 @@
 
   <!-- Modal equipo -->
   <div id="equipment-form-modal" onclick="if (event.target === this) window.inventoryUI.closeEquipmentFormModal()"
-    class="modal-backdrop fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
->
+    class="modal-backdrop fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
     <div
       class="modal-container glass-panel w-full max-w-2xl rounded-2xl border border-slate-700 bg-slate-950 p-6 space-y-4 max-h-[92vh] overflow-y-auto">
       <div class="flex items-center justify-between border-b border-slate-800 pb-3">
@@ -2150,7 +2363,7 @@
     <div
       class="modal-container glass-panel w-full max-w-5xl rounded-2xl border border-slate-700 bg-slate-950/95 overflow-hidden flex flex-col max-h-[92vh]">
 
-      
+
       <div class="p-4 px-6 border-b border-slate-800 flex items-center justify-between gap-4 bg-slate-900/80">
         <div class="min-w-0">
           <span id="viewer-session"
@@ -2158,19 +2371,19 @@
           <h4 id="viewer-title" class="text-base sm:text-lg font-bold text-white truncate"></h4>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          
+
           <a id="viewer-external-link" href="#" target="_blank" rel="noopener noreferrer"
             class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs transition"
             title="Abrir enlace directo en Google Drive">
             <i class="fa-solid fa-arrow-up-right-from-square"></i>
           </a>
-          
+
           <a id="viewer-download-link" href="#" target="_blank" download
             class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs transition"
             title="Descargar archivo">
             <i class="fa-solid fa-download"></i>
           </a>
-          
+
           <button onclick="window.ui.closeViewer()"
             class="p-2 rounded-lg bg-slate-800 hover:bg-red-900/50 text-slate-300 hover:text-red-300 text-xs transition"
             title="Cerrar">
@@ -2179,14 +2392,14 @@
         </div>
       </div>
 
-      
+
       <div class="p-4 sm:p-6 flex-1 overflow-y-auto">
         <div id="viewer-iframe-container" class="w-full">
-          
+
         </div>
       </div>
 
-      
+
       <div
         class="p-3 px-6 border-t border-slate-800/80 bg-slate-900/50 flex items-center justify-between text-xs text-slate-400">
         <span class="flex items-center gap-1.5">
@@ -2244,14 +2457,14 @@
           </div>
         </div>
 
-        
+
         <div id="login-error"
           class="hidden p-3 rounded-lg bg-red-950/60 border border-red-800/60 text-red-300 text-xs flex items-center gap-2">
           <i class="fa-solid fa-circle-exclamation shrink-0"></i>
           <span></span>
         </div>
 
-        
+
         <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-[11px] text-slate-400 space-y-1">
           <div class="flex items-center gap-1.5 text-teal-200 font-semibold">
             <i class="fa-solid fa-circle-info"></i>
@@ -2356,7 +2569,7 @@
             placeholder="Objetivo 1&#10;Objetivo 2&#10;Objetivo 3"></textarea>
         </div>
 
-        
+
         <div class="pt-3 border-t border-slate-800">
           <div class="flex items-center justify-between mb-3">
             <span class="font-bold text-white flex items-center gap-1.5">
@@ -2369,7 +2582,7 @@
             </button>
           </div>
 
-          
+
           <div id="form-resources-list" class="space-y-3"></div>
         </div>
 
@@ -2498,7 +2711,8 @@
               <option value="Tutor Metodológico">Tutor Metodológico</option>
               <option value="Jurado Calificador Principal">Jurado Calificador Principal</option>
               <option value="Jurado Suplente">Jurado Suplente</option>
-              <option value="Coordinador de Proyecto Socio Tecnológico">Coordinador de Proyecto Socio Tecnológico</option>
+              <option value="Coordinador de Proyecto Socio Tecnológico">Coordinador de Proyecto Socio Tecnológico
+              </option>
             </select>
           </div>
         </div>
@@ -2535,7 +2749,7 @@
   <!-- Toast container -->
   <div id="toast-container" class="fixed top-6 right-6 z-50 flex flex-col gap-3 pointer-events-none"></div>
 
-  
+
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
   <script src="js/firebase-config.js?v=20261127b"></script>
@@ -2543,7 +2757,7 @@
   <script src="js/main.js?v=20261127b"></script>
   <!-- Script Filtros Destinos y Cotizador -->
   <script>
-    document.addEventListener('DOMContentLoaded', function() {
+    document.addEventListener('DOMContentLoaded', function () {
       const filtroRegion = document.getElementById('filtro-region');
       const filtroPrecio = document.getElementById('filtro-precio');
       const filtroAccesible = document.getElementById('filtro-accesible');
@@ -2602,8 +2816,10 @@
   </script>
   <script src="js/cotizador.js"></script>
   <!-- MODAL DE RESERVA -->
-  <div id="modal-reserva" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md hidden">
-    <div class="glass-panel w-full max-w-lg rounded-2xl border border-teal-500/40 shadow-2xl overflow-hidden animate-in fade-in zoom-in duration-200">
+  <div id="modal-reserva"
+    class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md hidden">
+    <div
+      class="glass-panel w-full max-w-lg rounded-2xl border border-teal-500/40 shadow-2xl overflow-hidden animate-in fade-in zoom-in duration-200">
       <div class="px-6 py-4 bg-teal-950/60 border-b border-teal-800/50 flex items-center justify-between">
         <h3 class="text-white font-black text-lg flex items-center gap-2">
           <i class="fa-solid fa-ticket text-amber-300"></i>
@@ -2620,41 +2836,51 @@
 
           <div>
             <label for="res-nombre" class="block text-slate-300 font-semibold mb-1">Nombre y Apellido</label>
-            <input type="text" id="res-nombre" required placeholder="Ej. María Rodríguez" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+            <input type="text" id="res-nombre" required placeholder="Ej. María Rodríguez"
+              class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label for="res-ci" class="block text-slate-300 font-semibold mb-1">Cédula de Identidad</label>
-              <input type="text" id="res-ci" required placeholder="V-12345678" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+              <input type="text" id="res-ci" required placeholder="V-12345678"
+                class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
             </div>
             <div>
               <label for="res-telefono" class="block text-slate-300 font-semibold mb-1">Teléfono Móvil</label>
-              <input type="tel" id="res-telefono" required placeholder="0414-1234567" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+              <input type="tel" id="res-telefono" required placeholder="0414-1234567"
+                class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
             </div>
           </div>
 
           <div>
             <label for="res-correo" class="block text-slate-300 font-semibold mb-1">Correo Electrónico</label>
-            <input type="email" id="res-correo" required placeholder="correo@uneti.edu.ve" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+            <input type="email" id="res-correo" required placeholder="correo@uneti.edu.ve"
+              class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label for="res-fecha" class="block text-slate-300 font-semibold mb-1">Fecha de Viaje</label>
-              <input type="date" id="res-fecha" required class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+              <input type="date" id="res-fecha" required
+                class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
             </div>
             <div>
               <label for="res-personas" class="block text-slate-300 font-semibold mb-1">Número de Personas</label>
-              <input type="number" id="res-personas" min="1" max="20" value="1" required class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
+              <input type="number" id="res-personas" min="1" max="20" value="1" required
+                class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-teal-800 text-slate-100 focus:outline-none focus:border-teal-400">
             </div>
           </div>
 
-          <div id="reserva-toast" class="hidden p-3 rounded-xl bg-emerald-950/80 border border-emerald-500/50 text-emerald-200 text-center font-medium"></div>
+          <div id="reserva-toast"
+            class="hidden p-3 rounded-xl bg-emerald-950/80 border border-emerald-500/50 text-emerald-200 text-center font-medium">
+          </div>
 
           <div class="pt-2 flex items-center justify-end gap-3">
-            <button type="button" id="modal-cerrar-btn" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold transition">Cancelar</button>
-            <button type="submit" id="btn-confirmar-reserva" class="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black transition shadow-lg shadow-amber-500/20 flex items-center gap-2">
+            <button type="button" id="modal-cerrar-btn"
+              class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold transition">Cancelar</button>
+            <button type="submit" id="btn-confirmar-reserva"
+              class="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black transition shadow-lg shadow-amber-500/20 flex items-center gap-2">
               <i class="fa-solid fa-check-circle"></i>
               <span>Confirmar Reserva</span>
             </button>
@@ -2668,7 +2894,7 @@
   <script>
     // FirebaseSync Mock & Core Logic
     window.FirebaseSync = window.FirebaseSync || {
-      registrarReserva: function(datos) {
+      registrarReserva: function (datos) {
         return new Promise((resolve) => {
           setTimeout(() => {
             const reservas = JSON.parse(localStorage.getItem('fundatur_reservas') || '[]');
@@ -2802,7 +3028,7 @@
       function renderTestimonios() {
         if (!testimoniosLista) return;
         testimoniosLista.innerHTML = '';
-        
+
         const guardados = JSON.parse(localStorage.getItem('fundatur_testimonios') || '[]');
         const todos = [...guardados, ...testimoniosDemo];
 

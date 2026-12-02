@@ -1,0 +1,38 @@
+{
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": true,
+        "scminput": false
+    },
+    "chat.agent.enabled": true,
+    "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+    "github.copilot.chat.testGeneration.instructions": [
+        {
+            "text": "Write focused tests and include both success and failure cases."
+        }
+    ],
+    "files.exclude": {
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/reports": false
+    },
+    "editor.inlineSuggest.enabled": true,
+    "editor.inlineSuggest.syntaxHighlightingEnabled": true,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit"
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.scrollback": 10000,
+    "task.autoDetect": "on",
+    "security.workspace.trust.enabled": true,
+    "git.autofetch": true,
+    "git.confirmSync": false,
+    "aiQuotaTracker.enabled": true,
+    "aiQuotaTracker.provider": "GitHub Copilot",
+    "aiQuotaTracker.reportPath": "reports/copilot-quota.json",
+    "aiQuotaTracker.warningThresholdPercent": 80,
+    "aiQuotaTracker.criticalThresholdPercent": 95
+}

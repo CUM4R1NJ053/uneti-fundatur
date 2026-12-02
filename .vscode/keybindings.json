@@ -1,0 +1,22 @@
+[
+    {
+        "key": "ctrl+alt+a",
+        "command": "workbench.action.chat.open",
+        "when": "!terminalFocus"
+    },
+    {
+        "key": "ctrl+alt+c",
+        "command": "workbench.action.tasks.runTask",
+        "args": "AI: Check quota"
+    },
+    {
+        "key": "ctrl+alt+i",
+        "command": "inlineChat.start",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "ctrl+alt+g",
+        "command": "workbench.action.tasks.runTask",
+        "args": "AI: Check repository"
+    }
+]
