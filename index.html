@@ -175,8 +175,8 @@
     </button>
     <button type="button" onclick="window.navManager.switchSection('inventario')" data-section="inventario"
       class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
-      <i class="fa-solid fa-table-list text-[11px] text-emerald-400"></i>
-      <span>Inventario (40)</span>
+      <i class="fa-solid fa-stethoscope text-[11px] text-teal-400"></i>
+      <span>Diagnóstico (40)</span>
     </button>
     <button type="button" onclick="window.navManager.switchSection('soporte-glpi')" data-section="soporte-glpi"
       class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
@@ -186,8 +186,8 @@
     <button type="button" onclick="window.navManager.switchSection('habilidades-blandas')"
       data-section="habilidades-blandas"
       class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
-      <i class="fa-solid fa-handshake-angle text-[11px] text-amber-400"></i>
-      <span>Habilidades Blandas</span>
+      <i class="fa-solid fa-brain text-[11px] text-amber-400"></i>
+      <span>Habilidades Blandas y Técnicas</span>
     </button>
     <button type="button" onclick="window.navManager.switchSection('sesiones')" data-section="sesiones"
       class="nav-tab-btn shrink-0 px-3 py-1.5 rounded-lg transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium">
@@ -1939,9 +1939,8 @@
       </div>
     </section>
 
-    <!-- Sección Equipo eliminada: la información se presenta únicamente en el pie de página -->
-    <!--
-    <section id="equipo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800/60 hidden">
+    <!-- Equipo eliminado como sección independiente; solo se muestra en el pie de página -->
+    <template id="equipo-legacy">
       <div class="text-center max-w-2xl mx-auto mb-10">
         <span
           class="text-xs font-semibold text-teal-300 uppercase tracking-wider flex items-center justify-center gap-1.5">
@@ -2051,8 +2050,7 @@
         </div>
 
       </div>
-    </section>
-    -->
+    </template>
 
   </main>
 
