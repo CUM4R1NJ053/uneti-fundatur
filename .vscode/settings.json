@@ -30,6 +30,8 @@
     "security.workspace.trust.enabled": true,
     "git.autofetch": true,
     "git.confirmSync": false,
+    "git.useEditorAsCommitInput": false,
+    "git.enableSmartCommit": true,
     "aiQuotaTracker.enabled": true,
     "aiQuotaTracker.provider": "GitHub Copilot",
     "aiQuotaTracker.reportPath": "reports/copilot-quota.json",
