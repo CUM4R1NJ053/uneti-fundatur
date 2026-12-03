@@ -2333,7 +2333,8 @@
         </div>
 
         <div class="flex flex-wrap items-center justify-center gap-4">
-          <a href="#hero" class="hover:text-amber-300 transition">Volver arriba</a>
+          <button type="button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            class="hover:text-amber-300 transition cursor-pointer">Volver arriba</button>
           <span class="text-slate-700">•</span>
           <button onclick="window.ui.openLoginModal()" class="hover:text-teal-300 transition flex items-center gap-1">
             <i class="fa-solid fa-lock text-[10px]"></i>
