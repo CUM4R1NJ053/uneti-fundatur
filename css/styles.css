@@ -1,13 +1,13 @@
 /* Variables CSS — FUNDATUR SOCIAL: Identidad Turismo Tropical & Océano Profundo */
 
 :root {
-  --uneti-ocean:    #00897B;
-  --uneti-deep:     #00695C;
-  --uneti-primary:  #00BFA5;
-  --uneti-gold:     #FFB300;
-  --uneti-sand:     #E0F2F1;
-  --uneti-aqua:     #00E5FF;
-  --uneti-border:   rgba(0, 229, 255, 0.4);
+  --uneti-ocean: #00897B;
+  --uneti-deep: #00695C;
+  --uneti-primary: #00BFA5;
+  --uneti-gold: #FFB300;
+  --uneti-sand: #E0F2F1;
+  --uneti-aqua: #00E5FF;
+  --uneti-border: rgba(0, 229, 255, 0.4);
 }
 
 /* ── Fondo: Degradado de Verde Turquesa (#00BFA5) a Azul Agua (#00E5FF) ── */
