@@ -376,9 +376,20 @@ footer .glass-panel .text-amber-400 {
   color: #0F766E !important;
 }
 
-.glass-panel .bg-gradient-to-t h4 {
+.glass-panel .relative > .absolute.bottom-3,
+.glass-panel .relative > .absolute.bottom-3 h4 {
   color: #FFFFFF !important;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+.glass-panel .relative > .absolute.bottom-3 .text-teal-300 {
+  color: #5EEAD4 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+}
+
+.glass-panel .relative > .absolute.bottom-3 .text-amber-300 {
+  color: #F4A582 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
 }
 
 /* ── Animación llamativa para botones CTA principales ── */
