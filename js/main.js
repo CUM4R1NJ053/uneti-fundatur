@@ -2370,11 +2370,11 @@
           loginBtn.classList.add('bg-slate-800', 'hover:bg-red-950/40', 'text-red-400', 'border-red-900/40');
         } else {
           loginBtn.innerHTML = `
-            <i class="fa-solid fa-shield-halved text-sky-400"></i>
+            <i class="fa-solid fa-shield-halved text-white"></i>
             <span>Acceso Docente / Admin</span>
           `;
-          loginBtn.classList.add('bg-slate-800', 'hover:bg-slate-700', 'text-slate-200');
-          loginBtn.classList.remove('hover:bg-red-950/40', 'text-red-400', 'border-red-900/40');
+          loginBtn.classList.remove('bg-slate-800', 'hover:bg-slate-700', 'text-slate-200', 'hover:bg-red-950/40', 'text-red-400', 'border-red-900/40');
+          loginBtn.classList.add('bg-white/15', 'hover:bg-white/25', 'text-white', 'border-white/25');
         }
       }
 
@@ -3415,9 +3415,9 @@
         const padClass = isMobile ? 'px-3 py-1.5 rounded-lg' : 'px-3 py-1.5 rounded-xl';
 
         if (btnTarget === targetId) {
-          btn.className = `nav-tab-btn ${isMobile ? 'shrink-0 ' : ''}${padClass} transition flex items-center gap-1.5 bg-sky-500/20 text-sky-300 border border-sky-500/50 shadow-sm shadow-sky-500/20 font-bold`;
+          btn.className = `nav-tab-btn ${isMobile ? 'shrink-0 ' : ''}${padClass} transition flex items-center gap-1.5 bg-white text-teal-800 border border-white shadow-md font-bold`;
         } else {
-          btn.className = `nav-tab-btn ${isMobile ? 'shrink-0 ' : ''}${padClass} transition flex items-center gap-1.5 text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent font-medium`;
+          btn.className = `nav-tab-btn ${isMobile ? 'shrink-0 ' : ''}${padClass} transition flex items-center gap-1.5 text-white/95 hover:text-white hover:bg-white/15 border border-transparent font-semibold`;
         }
       });
 

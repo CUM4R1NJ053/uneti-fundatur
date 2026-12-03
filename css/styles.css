@@ -1,13 +1,13 @@
 /* Variables CSS — FUNDATUR SOCIAL: Identidad Turismo Tropical & Océano Profundo */
 
 :root {
-  --uneti-ocean:    #042638;
-  --uneti-deep:     #021521;
-  --uneti-primary:  #0D9488;
-  --uneti-gold:     #F59E0B;
-  --uneti-sand:     #FDE68A;
-  --uneti-aqua:     #2DD4BF;
-  --uneti-border:   rgba(45, 212, 191, 0.22);
+  --uneti-ocean: #042638;
+  --uneti-deep: #021521;
+  --uneti-primary: #0D9488;
+  --uneti-gold: #F59E0B;
+  --uneti-sand: #FDE68A;
+  --uneti-aqua: #2DD4BF;
+  --uneti-border: rgba(45, 212, 191, 0.22);
 }
 
 /* ── Fondo: Profundo Océano Tropical (sin cuadrícula, con rayos de sol y olas) ── */
@@ -46,35 +46,409 @@ body::before {
   background-size: 100% 240px;
 }
 
-/* ── Paneles glass — tono océano caribeño ───────────────────────────── */
-.glass-panel {
-  background: rgba(5, 38, 54, 0.74);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(45, 212, 191, 0.18);
-  box-shadow: 0 12px 32px -10px rgba(1, 14, 22, 0.6);
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+/* ── Fondo: Turquesa Vibrante Tropical (idéntico al diseño de referencia) ── */
+body {
+  position: relative;
+  background-color: #00A896;
+  background-image:
+    conic-gradient(from 165deg at 50% -12%, rgba(255, 255, 255, 0.22) 0deg, rgba(24, 255, 255, 0.2) 18deg, transparent 42deg),
+    radial-gradient(ellipse 95% 45% at 50% 0%, rgba(24, 255, 255, 0.45) 0%, rgba(0, 191, 165, 0.35) 48%, transparent 80%),
+    linear-gradient(135deg, #00897B 0%, #00BFA5 50%, #00ACC1 100%);
+  background-attachment: fixed;
+  color: #FFFFFF;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
+
+/* Olas marinas sutiles */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.2;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' fill-opacity='0.35' d='M0,192L60,186.7C120,181,240,171,360,181.3C480,192,600,224,720,224C840,224,960,192,1080,176C1200,160,1320,160,1380,160L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100% 240px;
+}
+
+/* ── Paneles glass — Tarjetas Crema Cálido (#FFFDF4) sobre fondo Turquesa ── */
+.glass-panel {
+  background: #FFFDF4 !important;
+  border: 1.5px solid #99E2D8;
+  box-shadow:
+    0 12px 30px -8px rgba(0, 77, 64, 0.28),
+    0 2px 8px rgba(0, 0, 0, 0.06);
+  color: #1E293B;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
 .glass-panel:hover {
-  border-color: rgba(245, 158, 11, 0.38);
-  box-shadow: 0 16px 36px -6px rgba(13, 148, 136, 0.25);
+  border-color: #F4A582;
+  transform: translateY(-2px);
+  box-shadow:
+    0 18px 36px -8px rgba(0, 77, 64, 0.35),
+    0 0 0 1px rgba(244, 165, 130, 0.45);
+}
+
+.glass-panel h2,
+.glass-panel h3,
+.glass-panel h4,
+.glass-panel h5,
+.glass-panel strong {
+  color: #0F2933 !important;
+}
+
+.glass-panel p,
+.glass-panel li,
+.glass-panel label,
+.glass-panel td {
+  color: #334155 !important;
+}
+
+.glass-panel .text-slate-100,
+.glass-panel .text-slate-200,
+.glass-panel .text-slate-300,
+.glass-panel .text-white {
+  color: #1E293B !important;
+}
+
+.glass-panel .text-slate-400,
+.glass-panel .text-slate-500 {
+  color: #475569 !important;
+}
+
+/* Sub-bloques internos dentro de tarjetas crema */
+.glass-panel .bg-slate-900,
+.glass-panel .bg-slate-900\/80,
+.glass-panel .bg-slate-900\/70,
+.glass-panel .bg-slate-900\/60,
+.glass-panel .bg-slate-900\/90,
+.glass-panel .bg-slate-800\/50,
+.glass-panel .bg-slate-800\/60,
+.glass-panel .bg-slate-800\/80 {
+  background-color: #F2FBF9 !important;
+  border-color: #CBECE7 !important;
+}
+
+.glass-panel .bg-slate-800\/90 {
+  background-color: #CCFBF1 !important;
+  color: #0F766E !important;
+  border: 1px solid #99F6E4 !important;
+}
+
+.glass-panel .bg-sky-950\/60 {
+  background-color: #E0F2FE !important;
+  border-color: #7DD3FC !important;
+}
+
+.glass-panel .bg-slate-950\/60 {
+  background-color: #E0F7F4 !important;
+  border-color: #80DDD0 !important;
+}
+
+.glass-panel .bg-slate-950\/60 summary:hover {
+  background-color: #CCFBF1 !important;
+}
+
+.glass-panel input,
+.glass-panel select,
+.glass-panel textarea {
+  background-color: #FFFFFF !important;
+  color: #1E293B !important;
+  border-color: #99E2D8 !important;
+}
+
+.glass-panel thead tr {
+  background-color: #E6F7F5 !important;
+  color: #0F2933 !important;
+}
+
+.glass-panel th {
+  color: #0F2933 !important;
+}
+
+.glass-panel .text-teal-200,
+.glass-panel .text-teal-300,
+.glass-panel .text-teal-400,
+.glass-panel .text-emerald-300,
+.glass-panel .text-emerald-400,
+.glass-panel .text-cyan-300 {
+  color: #0D9488 !important;
+}
+
+.glass-panel .text-red-300,
+.glass-panel .text-red-400 {
+  color: #DC2626 !important;
+}
+
+.glass-panel .text-orange-300,
+.glass-panel .text-orange-400 {
+  color: #D97736 !important;
+}
+
+.glass-panel .text-rose-300,
+.glass-panel .text-rose-400 {
+  color: #BE123C !important;
+}
+
+.glass-panel .text-sky-300,
+.glass-panel .text-sky-400 {
+  color: #0369A1 !important;
+}
+
+.glass-panel .text-purple-300,
+.glass-panel .text-purple-400 {
+  color: #7E22CE !important;
+}
+
+.glass-panel .bg-slate-800,
+.glass-panel .bg-slate-800 *,
+.glass-panel .bg-slate-950,
+.glass-panel .bg-slate-950 * {
+  color: #F1F5F9 !important;
+}
+
+/* ── Restaurar estilo oscuro original en el pie de página (footer) ── */
+footer .glass-panel {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border: 1px solid rgba(51, 65, 85, 0.8) !important;
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.5) !important;
+  color: #F8FAFC !important;
+}
+
+footer .glass-panel:hover {
+  border-color: rgba(45, 212, 191, 0.5) !important;
+  box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.6) !important;
+}
+
+footer .glass-panel h2,
+footer .glass-panel h3,
+footer .glass-panel h4,
+footer .glass-panel h5,
+footer .glass-panel strong,
+footer .glass-panel .text-white {
+  color: #FFFFFF !important;
+}
+
+footer .glass-panel p,
+footer .glass-panel li,
+footer .glass-panel .text-slate-300 {
+  color: #CBD5E1 !important;
+}
+
+footer .glass-panel .text-slate-400,
+footer .glass-panel .text-slate-500 {
+  color: #94A3B8 !important;
+}
+
+footer .glass-panel .bg-slate-900,
+footer .glass-panel .bg-slate-900\/80,
+footer .glass-panel .bg-slate-900\/70,
+footer .glass-panel .bg-slate-900\/90,
+footer .glass-panel .bg-slate-800\/50,
+footer .glass-panel .bg-slate-800\/60,
+footer .glass-panel .bg-slate-800\/80 {
+  background-color: rgba(15, 23, 42, 0.85) !important;
+  border-color: rgba(51, 65, 85, 0.7) !important;
+}
+
+footer .glass-panel .text-teal-200,
+footer .glass-panel .text-teal-300,
+footer .glass-panel .text-teal-400 {
+  color: #5EEAD4 !important;
+}
+
+footer .glass-panel .text-amber-300,
+footer .glass-panel .text-amber-400 {
+  color: #F4A582 !important;
+}
+
+.glass-panel .bg-teal-600,
+.glass-panel .bg-emerald-600,
+.glass-panel .bg-emerald-700,
+.glass-panel .bg-amber-500,
+.glass-panel .bg-amber-600,
+.glass-panel .bg-purple-600,
+.glass-panel .bg-sky-600 {
+  color: #FFFFFF !important;
+}
+
+.glass-panel .bg-teal-600 span,
+.glass-panel .bg-emerald-600 span,
+.glass-panel .bg-emerald-700 span,
+.glass-panel .bg-amber-500 span,
+.glass-panel .bg-amber-600 span {
+  color: #FFFFFF !important;
 }
 
 .glass-header {
-  background: rgba(3, 28, 42, 0.9);
+  background: rgba(0, 168, 150, 0.96);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(45, 212, 191, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
 }
 
-/* ── Resplandor dorado en hover ─────────────────────────────────────── */
+/* ── Acento naranja durazno claro, igual al de la infografía de habilidades blandas ── */
+.text-amber-300,
+.text-amber-400,
+.text-amber-500,
+.text-amber-600 {
+  color: #F4A582 !important;
+}
+
+.glass-panel .text-amber-300,
+.glass-panel .text-amber-400,
+.glass-panel .text-amber-500,
+.glass-panel .text-amber-600 {
+  color: #D97736 !important;
+}
+
+.bg-amber-400,
+.bg-amber-500,
+.bg-amber-600 {
+  background-color: #F4A582 !important;
+}
+
+.hover\:bg-amber-400:hover,
+.hover\:bg-amber-500:hover,
+.hover\:bg-amber-600:hover {
+  background-color: #F7B89B !important;
+}
+
+.bg-amber-500\/20,
+.bg-amber-500\/15,
+.bg-amber-500\/10,
+.bg-amber-600\/20,
+.bg-amber-600\/15,
+.bg-amber-600\/10 {
+  background-color: rgba(244, 165, 130, 0.2) !important;
+}
+
+.border-amber-400,
+.border-amber-500,
+.border-amber-600 {
+  border-color: #F4A582 !important;
+}
+
+.bg-amber-950\/80,
+.bg-amber-950\/60,
+.bg-amber-950\/50,
+.bg-amber-950\/40,
+.bg-amber-900\/60 {
+  background-color: rgba(244, 165, 130, 0.22) !important;
+}
+
+.glass-panel .bg-red-950\/30,
+.glass-panel .bg-red-950\/60,
+.glass-panel .bg-red-950\/70 {
+  background-color: #FEF2F2 !important;
+  border-color: #FECACA !important;
+}
+
+.glass-panel .bg-amber-950\/30,
+.glass-panel .bg-amber-950\/60,
+.glass-panel .bg-amber-950\/70,
+.glass-panel .bg-orange-950\/60,
+.glass-panel .bg-orange-950\/70 {
+  background-color: #FFF7ED !important;
+  border-color: #FED7AA !important;
+}
+
+.glass-panel .text-amber-200 {
+  color: #B45309 !important;
+}
+
+.glass-panel .text-emerald-200 {
+  color: #047857 !important;
+}
+
+.glass-panel .bg-slate-700,
+.glass-panel .bg-slate-700 * {
+  background-color: #CCFBF1 !important;
+  color: #0F766E !important;
+}
+
+.glass-panel .bg-gradient-to-t h4 {
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+
+/* ── Animación llamativa para botones CTA principales ── */
+@keyframes cta-shine {
+  0% { transform: translateX(-140%) skewX(-20deg); }
+  35%, 100% { transform: translateX(220%) skewX(-20deg); }
+}
+
+@keyframes cta-glow {
+  0%, 100% {
+    box-shadow: 0 6px 18px rgba(244, 165, 130, 0.45), 0 0 0 0 rgba(244, 165, 130, 0.45);
+  }
+  50% {
+    box-shadow: 0 10px 26px rgba(244, 165, 130, 0.65), 0 0 0 6px rgba(244, 165, 130, 0);
+  }
+}
+
+.btn-cta-pulse {
+  position: relative;
+  overflow: hidden;
+  animation: cta-glow 2.6s ease-in-out infinite;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease !important;
+}
+
+.btn-cta-pulse::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+  animation: cta-shine 3.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.btn-cta-pulse:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.04);
+}
+
+.btn-cta-pulse:active {
+  transform: scale(0.98);
+}
+
+.glass-panel .bg-teal-950\/40,
+.glass-panel .bg-teal-950\/80,
+.glass-panel .bg-emerald-950\/40,
+.glass-panel .bg-emerald-950\/60,
+.glass-panel .bg-emerald-950\/85 {
+  background-color: #CCFBF1 !important;
+  border-color: #99F6E4 !important;
+}
+
+.glass-panel tbody tr:hover {
+  background-color: #E6F7F5 !important;
+}
+
+#banner-section .glass-panel p {
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+}
+
 .tech-glow {
   position: relative;
 }
+
 .tech-glow::after {
   content: '';
   position: absolute;
-  top: -2px; left: -2px; right: -2px; bottom: -px;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -px;
   background: linear-gradient(45deg, #0d9488, #2dd4bf, #f59e0b, #fbbf24);
   border-radius: inherit;
   z-index: -1;
@@ -82,25 +456,46 @@ body::before {
   transition: opacity 0.3s ease;
   filter: blur(7px);
 }
+
 .tech-glow:hover::after {
   opacity: 0.65;
 }
 
 /* ── Scrollbars ─────────────────────────────────────────────────────── */
-::-webkit-scrollbar { width: 8px; height: 8px; }
-::-webkit-scrollbar-track { background: #021521; }
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #021521;
+}
+
 ::-webkit-scrollbar-thumb {
   background: #09495c;
   border-radius: 4px;
-  border: 1px solid rgba(45,212,191,0.25);
+  border: 1px solid rgba(45, 212, 191, 0.25);
 }
-::-webkit-scrollbar-thumb:hover { background: #0D9488; }
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0D9488;
+}
 
 /* ── Animaciones ────────────────────────────────────────────────────── */
 @keyframes pulse-subtle {
-  0%, 100% { opacity: 1;   transform: scale(1);    }
-  50%       { opacity: 0.6; transform: scale(1.15); }
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.6;
+    transform: scale(1.15);
+  }
 }
+
 .pulse-dot {
   animation: pulse-subtle 2.5s infinite ease-in-out;
 }
@@ -114,46 +509,93 @@ body::before {
   background: #000;
   border-radius: 0.75rem;
   overflow: hidden;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
 }
+
 .drive-embed-container iframe {
-  position: absolute; top: 0; left: 0;
-  width: 100%; height: 100%; border: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
+
 .drive-doc-container {
-  position: relative; width: 100%; height: 72vh;
-  background: #1E293B; border-radius: 0.75rem; overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: 72vh;
+  background: #1E293B;
+  border-radius: 0.75rem;
+  overflow: hidden;
 }
+
 .drive-doc-container iframe {
-  position: absolute; top: 0; left: 0;
-  width: 100%; height: 100%; border: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* ── Acordeón ───────────────────────────────────────────────────────── */
-details summary::-webkit-details-marker { display: none; }
-details[open] summary .accordion-chevron { transform: rotate(180deg); }
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] summary .accordion-chevron {
+  transform: rotate(180deg);
+}
 
 /* ── Modales ────────────────────────────────────────────────────────── */
-.modal-backdrop { opacity: 0; transition: opacity 0.25s ease-out; }
-.modal-backdrop.active { opacity: 1; }
+.modal-backdrop {
+  opacity: 0;
+  transition: opacity 0.25s ease-out;
+}
+
+.modal-backdrop.active {
+  opacity: 1;
+}
+
 .modal-container {
   transform: scale(0.95);
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.modal-backdrop.active .modal-container { transform: scale(1); }
+
+.modal-backdrop.active .modal-container {
+  transform: scale(1);
+}
 
 /* ── Toast ──────────────────────────────────────────────────────────── */
 .toast-item {
   transform: translateX(120%);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
 }
-.toast-item.show { transform: translateX(0); }
+
+.toast-item.show {
+  transform: translateX(0);
+}
 
 /* ── Impresión ──────────────────────────────────────────────────────── */
 @media print {
-  body { background: #FFF !important; color: #000 !important; }
-  body::before { display: none !important; }
-  .no-print, header, footer, #admin-bar, .action-btn { display: none !important; }
+  body {
+    background: #FFF !important;
+    color: #000 !important;
+  }
+
+  body::before {
+    display: none !important;
+  }
+
+  .no-print,
+  header,
+  footer,
+  #admin-bar,
+  .action-btn {
+    display: none !important;
+  }
+
   .glass-panel {
     border: 1px solid #CBD5E1 !important;
     box-shadow: none !important;
@@ -171,6 +613,7 @@ details[open] summary .accordion-chevron { transform: rotate(180deg); }
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 .line-clamp-3 {
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -180,46 +623,48 @@ details[open] summary .accordion-chevron { transform: rotate(180deg); }
 
 /* ── MEJORAS UX MÓVIL ── */
 @media (max-width: 640px) {
+
   .paquete-card,
   .zona-card,
   [data-destino] {
     margin-bottom: 0.75rem;
   }
-  
+
   button[role='button'],
   summary {
     min-height: 44px;
     min-width: 44px;
     font-size: 1rem;
   }
-  
+
   input,
   select,
   textarea {
     font-size: 1rem;
   }
-  
+
   #cotizador-form,
   #modal-reserva .grid {
     grid-template-columns: 1fr;
   }
-  
+
   .btn-reservar[data-reservar] {
     min-height: 44px;
   }
-  
+
   @keyframes fadeInDetails {
     from {
       opacity: 0;
       transform: translateY(4px);
     }
+
     to {
       opacity: 1;
       transform: translateY(0);
     }
   }
-  
-  details > div {
+
+  details>div {
     animation: fadeInDetails 0.2s ease-out forwards;
   }
 }

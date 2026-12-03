@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 
 <head>
@@ -37,8 +37,8 @@
               card: '#FFFFFF',
               primary: '#00BFA5',
               accent: '#109876',
-              secondary: '#E66C37',
-              gold: '#E5A93B',
+              secondary: '#F4A582',
+              gold: '#F7B89B',
               border: '#B2DFDB'
             }
           },
@@ -237,7 +237,7 @@
         <h2 class="text-3xl sm:text-4xl font-black text-white mb-2 tracking-tight">
           FUNDATUR <span class="text-amber-400">SOCIAL</span>
         </h2>
-        <p class="text-slate-400 text-sm max-w-2xl mx-auto">Fundación Nacional para el Turismo Social y Recreativo de
+        <p class="text-slate-100 font-medium text-sm sm:text-base max-w-2xl mx-auto">Fundación Nacional para el Turismo Social y Recreativo de
           Venezuela</p>
       </div>
 
@@ -467,7 +467,7 @@
       </div>
 
       <!-- Filtros de Destino -->
-      <div id="filtros-destinos" class="glass-panel p-5 rounded-2xl border border-teal-500/30 mb-8 space-y-4">
+      <div id="filtros-destinos" class="glass-panel p-5 rounded-2xl border border-teal-500/30 mt-8 mb-8 space-y-4">
         <h3 class="text-white font-bold text-lg flex items-center gap-2"><i
             class="fa-solid fa-filter text-amber-300"></i>Filtrar Destinos Turísticos</h3>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -749,7 +749,7 @@
 
         <div class="flex justify-end pt-2">
           <button type="button" id="btn-voucher"
-            class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs transition flex items-center gap-2 shadow-lg shadow-amber-500/20">
+            class="btn-cta-pulse px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs transition flex items-center gap-2 shadow-lg shadow-amber-500/20">
             <i class="fa-solid fa-file-arrow-down"></i>
             <span>Descargar Voucher (.txt)</span>
           </button>
@@ -761,17 +761,17 @@
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
           <div>
             <div
-              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-2">
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-[11px] font-semibold uppercase tracking-widest mb-2">
               <i class="fa-solid fa-tags text-amber-300"></i>
               Paquetes y Promociones
             </div>
-            <h3 class="text-white font-black text-2xl tracking-tight">Planes Sociales <span class="text-teal-300">y
+            <h3 class="text-white font-black text-2xl tracking-tight">Planes Sociales <span class="text-teal-200">y
                 Descuentos</span></h3>
-            <p class="text-slate-300 text-xs sm:text-sm mt-1">Tarifas subsidiadas con facilidades de pago para comunidad
+            <p class="text-slate-100 font-medium text-xs sm:text-sm mt-1">Tarifas subsidiadas con facilidades de pago para comunidad
               universitaria y sector público.</p>
           </div>
           <span
-            class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-200 bg-amber-950/50 border border-amber-500/35 px-3 py-1.5 rounded-xl shrink-0">
+            class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-200 bg-teal-950/70 border border-teal-700/50 px-3.5 py-1.5 rounded-full shrink-0">
             <i class="fa-solid fa-percent text-amber-300"></i>
             Hasta 35% de Descuento Social
           </span>
@@ -817,7 +817,7 @@
               </div>
 
               <button type="button" data-reservar="morrocoy-basico"
-                class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+                class="btn-reservar btn-cta-pulse mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
                 <i class="fa-solid fa-umbrella-beach"></i>
                 <span>🏖 Reservar Este Paquete</span>
               </button>
@@ -862,7 +862,7 @@
               </div>
 
               <button type="button" data-reservar="margarita-familiar"
-                class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+                class="btn-reservar btn-cta-pulse mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
                 <i class="fa-solid fa-umbrella-beach"></i>
                 <span>🏖 Reservar Este Paquete</span>
               </button>
@@ -887,7 +887,7 @@
             </div>
             <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
               <ul class="space-y-2 text-xs text-slate-300">
-                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Hospedaje en
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Hospedaje in
                   cabañas de montaña con chimenea</li>
                 <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-300"></i> Paseo por Laguna
                   de Mucubají y pueblos típicos</li>
@@ -907,7 +907,7 @@
               </div>
 
               <button type="button" data-reservar="merida-aventura"
-                class="btn-reservar mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
+                class="btn-reservar btn-cta-pulse mt-3 w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-2.5 rounded-xl transition-all min-h-[44px] flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20">
                 <i class="fa-solid fa-umbrella-beach"></i>
                 <span>🏖 Reservar Este Paquete</span>
               </button>
@@ -920,13 +920,13 @@
       <div id="testimonios" class="mt-16 pt-12 border-t border-teal-800/40">
         <div class="text-center max-w-2xl mx-auto mb-12">
           <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-3">
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-[11px] font-semibold uppercase tracking-widest mb-3">
             <i class="fa-solid fa-comments text-amber-300"></i>
             Testimonios & Experiencias
           </div>
           <h3 class="text-white font-black text-2xl sm:text-3xl tracking-tight">Lo que dicen nuestros <span
-              class="text-teal-300">viajeros y servidores</span></h3>
-          <p class="text-slate-300 text-xs sm:text-sm mt-2">Conoce las vivencias de estudiantes, profesores y
+              class="text-teal-200">viajeros y servidores</span></h3>
+          <p class="text-slate-100 font-medium text-xs sm:text-sm mt-2">Conoce las vivencias de estudiantes, profesores y
             trabajadores públicos que disfrutaron del turismo social.</p>
         </div>
 
@@ -988,7 +988,7 @@
               </div>
 
               <button type="submit"
-                class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-2.5 rounded-xl transition shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2">
+                class="btn-cta-pulse w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-2.5 rounded-xl transition shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2">
                 <i class="fa-solid fa-paper-plane"></i>
                 <span>Publicar Testimonio</span>
               </button>
@@ -1014,7 +1014,7 @@
 
 
             <div
-              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#0B2A35]/90 border border-amber-400/35 text-amber-300 text-xs font-semibold uppercase tracking-wider">
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-xs font-semibold uppercase tracking-widest">
               <span class="w-2 h-2 rounded-full bg-teal-400 pulse-dot"></span>
               <span id="project-trayecto">PNF en Ingeniería en Informática • Periodo Académico 2026-2027</span>
             </div>
@@ -1054,9 +1054,9 @@
                   Nacional</span>
               </div>
 
-              <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50">
-                <span class="block text-2xl sm:text-3xl font-extrabold text-orange-300">Tickets/Rust</span>
-                <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Soporte TI
+              <div class="glass-panel p-4 rounded-xl text-center border border-teal-800/50 flex flex-col items-center justify-center">
+                <span class="block text-base sm:text-lg font-extrabold text-orange-300 leading-tight break-words">Tickets / RustDesk</span>
+                <span class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold mt-1">Soporte TI
                   Central</span>
               </div>
 
@@ -1083,13 +1083,15 @@
 
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="text-xs font-semibold text-teal-300 uppercase tracking-wider flex items-center gap-1.5">
-            <i class="fa-solid fa-stethoscope text-teal-300"></i> Diagnóstico Tecnológico de Campo
-          </span>
+          <div
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-xs font-semibold uppercase tracking-widest mb-3">
+            <i class="fa-solid fa-stethoscope text-amber-300"></i>
+            <span>Diagnóstico Tecnológico de Campo</span>
+          </div>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mt-1">
             Diagnóstico Tecnológico — 40 Equipos (FUNDATUR SOCIAL)
           </h2>
-          <p class="text-xs text-slate-400 mt-1.5 max-w-3xl leading-relaxed">
+          <p class="text-sm text-slate-100 font-medium mt-2 max-w-3xl leading-relaxed">
             Muestra representativa auditada en las 4 sedes de la Fundación (Caracas, Maracay, Maracaibo y Puerto La
             Cruz).
             Diagnóstico técnico detallado para la asignación y reemplazo de equipos críticos mediante convenio con
@@ -1106,6 +1108,7 @@
           <button onclick="window.inventoryUI.exportCSV()"
             class="px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-md shadow-emerald-700/30">
             <i class="fa-solid fa-file-csv"></i>
+
             <span>Exportar CSV</span>
           </button>
           <a href="https://docs.google.com/spreadsheets/d/1vC_EX_HOJA_COSTOS_UNETI/edit?usp=sharing" target="_blank"
@@ -1115,7 +1118,6 @@
             <span>Hoja Drive (FND-01 a FND-40)</span>
           </a>
         </div>
-      </div>
       </div>
 
       <!-- Ilustraciones alusivas de Inventario (compactas) -->
@@ -1261,10 +1263,147 @@
         </div>
       </div>
 
+      <!-- Cuadro Resumen de Impacto Operativo y Coste de Pérdidas -->
+      <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-slate-800 mb-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-triangle-exclamation text-amber-300" aria-hidden="true"></i>
+              <span>Impacto Operativo y Coste de Pérdidas para la Empresa (18 Equipos con Falla)</span>
+            </h3>
+            <p class="text-xs text-slate-400 mt-1">
+              Análisis realista de lo que ocasiona cada tipo de falla detectada en la auditoría sobre la continuidad operativa, la seguridad de los datos y las finanzas de FUNDATUR SOCIAL.
+            </p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-red-950/60 border border-red-800/50 text-red-300 text-[11px] font-bold shrink-0">
+            45% del parque afectado
+          </span>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-800">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="bg-slate-900/90 text-slate-300 border-b border-slate-800">
+                <th class="p-3 font-bold">Caso / Falla Detectada</th>
+                <th class="p-3 font-bold">Equipos</th>
+                <th class="p-3 font-bold">¿Qué ocasiona en la empresa?</th>
+                <th class="p-3 font-bold whitespace-nowrap">Pérdida Est. / Mes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/60 text-slate-300">
+              <tr class="hover:bg-slate-900/40">
+                <td class="p-3 align-top">
+                  <span class="inline-block px-2 py-0.5 rounded bg-red-950/70 border border-red-800/50 text-red-300 font-bold text-[10px] mb-1">Hardware · Alta</span>
+                  <div class="font-semibold text-white">Ventilador de disipador con ruido excesivo y ruidos mecánicos en disco duro</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">FND-11 (Caracas)</div>
+                </td>
+                <td class="p-3 align-top font-mono text-slate-200 whitespace-nowrap">1 equipo<br><span class="text-[10px] text-slate-400">(crítico)</span></td>
+                <td class="p-3 align-top leading-relaxed">
+                  <strong>Riesgo inminente de pérdida total de información</strong> por fallo físico del disco (cabezales/platos) y apagados térmicos inesperados. Detiene la jornada del trabajador, genera retrabajo y puede requerir recuperación de datos de emergencia.
+                </td>
+                <td class="p-3 align-top font-bold text-red-300 whitespace-nowrap">
+                  $180 – $260 USD
+                  <div class="text-[10px] text-slate-400 font-normal">+ $250 riesgo datos</div>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-900/40">
+                <td class="p-3 align-top">
+                  <span class="inline-block px-2 py-0.5 rounded bg-red-950/70 border border-red-800/50 text-red-300 font-bold text-[10px] mb-1">Hardware · Alta</span>
+                  <div class="font-semibold text-white">Apagados térmicos, fuente con variación de voltaje, BIOS y tarjeta madre</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">FND-15, FND-22, FND-30, FND-38</div>
+                </td>
+                <td class="p-3 align-top font-mono text-slate-200 whitespace-nowrap">4 equipos</td>
+                <td class="p-3 align-top leading-relaxed">
+                  Interrupciones abruptas en taquilla y oficinas regionales, pérdida de formularios/registros sin guardar, errores de certificados por fecha desajustada y riesgo de quemar la tarjeta madre por picos eléctricos.
+                </td>
+                <td class="p-3 align-top font-bold text-red-300 whitespace-nowrap">
+                  $480 – $700 USD
+                  <div class="text-[10px] text-slate-400 font-normal">+ $450 daño eléctrico</div>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-900/40">
+                <td class="p-3 align-top">
+                  <span class="inline-block px-2 py-0.5 rounded bg-amber-950/70 border border-amber-800/50 text-amber-300 font-bold text-[10px] mb-1">Obsoleto · Alta</span>
+                  <div class="font-semibold text-white">2 GB de RAM, procesadores descontinuados y discos mecánicos lentos</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">FND-12, FND-21, FND-29, FND-37</div>
+                </td>
+                <td class="p-3 align-top font-mono text-slate-200 whitespace-nowrap">4 equipos</td>
+                <td class="p-3 align-top leading-relaxed">
+                  Retraso directo en entrega de nómina y reportes; el equipo se congela al abrir hojas de cálculo y paraliza taquillas de atención al público y gestión vacacional, desperdiciando entre 30% y 50% de la jornada laboral.
+                </td>
+                <td class="p-3 align-top font-bold text-amber-300 whitespace-nowrap">
+                  $420 – $620 USD
+                  <div class="text-[10px] text-slate-400 font-normal">horas-hombre perdidas</div>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-900/40">
+                <td class="p-3 align-top">
+                  <span class="inline-block px-2 py-0.5 rounded bg-orange-950/70 border border-orange-800/50 text-orange-300 font-bold text-[10px] mb-1">Software · Media/Baja</span>
+                  <div class="font-semibold text-white">Software no autorizado, malware, pantallas azules (BSOD) y red inestable</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">FND-13, FND-16, FND-23, FND-32, FND-39</div>
+                </td>
+                <td class="p-3 align-top font-mono text-slate-200 whitespace-nowrap">5 equipos</td>
+                <td class="p-3 align-top leading-relaxed">
+                  CPU al 100%, reinicios inesperados, caída del sistema de soporte por drivers alterados y exposición de credenciales o datos institucionales a malware. Consume horas del equipo TI en formateos y limpieza recurrente.
+                </td>
+                <td class="p-3 align-top font-bold text-orange-300 whitespace-nowrap">
+                  $270 – $400 USD
+                  <div class="text-[10px] text-slate-400 font-normal">soporte + inactividad</div>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-900/40">
+                <td class="p-3 align-top">
+                  <span class="inline-block px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300 font-bold text-[10px] mb-1">Sin control · Media</span>
+                  <div class="font-semibold text-white">Equipos trasladados o desubicados post-cuarentena sin ficha técnica</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">FND-14, FND-24, FND-31, FND-40</div>
+                </td>
+                <td class="p-3 align-top font-mono text-slate-200 whitespace-nowrap">4 equipos</td>
+                <td class="p-3 align-top leading-relaxed">
+                  Pérdida de trazabilidad patrimonial ante auditorías internas, desconocimiento del estado de parches/antivirus, demoras para ubicar el activo en soporte remoto y riesgo de extravío de bienes institucionales.
+                </td>
+                <td class="p-3 align-top font-bold text-slate-200 whitespace-nowrap">
+                  $100 – $145 USD
+                  <div class="text-[10px] text-slate-400 font-normal">gestión y auditoría</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Resumen financiero de pérdida estimada -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-red-950/30 border border-red-800/50 space-y-1">
+            <div class="text-[10px] uppercase tracking-wider text-red-300 font-bold">Pérdida Operativa Mensual</div>
+            <div class="text-xl font-black text-white">~$1,450 – $2,125 USD</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Equivalente a ~345 horas-hombre/mes improductivas (a $3.50–$5.00/h) más soporte correctivo reactivo.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-amber-950/30 border border-amber-800/50 space-y-1">
+            <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">Impacto Anual Proyectado</div>
+            <div class="text-xl font-black text-white">~$17,400 – $25,500 USD</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Costo acumulado en 12 meses si no se ejecuta el plan de mantenimiento, migración a SSD y ampliación de RAM.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-teal-950/40 border border-teal-700/50 space-y-1">
+            <div class="text-[10px] uppercase tracking-wider text-teal-300 font-bold">Riesgo Inmediato de Activos</div>
+            <div class="text-xl font-black text-white">$600 – $1,000 USD</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Exposición latente por pérdida irrecuperable de discos mecánicos (FND-11) y daños eléctricos en fuentes/placas.
+            </p>
+          </div>
+        </div>
+      </div>
+
 
 
       <div class="glass-panel p-4 sm:p-5 rounded-2xl border border-slate-800 mb-6 space-y-4">
-        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
 
           <div class="relative w-full md:w-80">
             <i
@@ -1328,14 +1467,15 @@
     <section id="soporte-glpi" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-b border-slate-800/60 hidden">
 
       <div class="text-center max-w-3xl mx-auto mb-10">
-        <span
-          class="text-xs font-semibold text-emerald-400 uppercase tracking-wider flex items-center justify-center gap-1.5">
-          <i class="fa-solid fa-headset text-emerald-400"></i> Plataforma de Atención de Fallas
-        </span>
+        <div
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-xs font-semibold uppercase tracking-widest mb-4">
+          <i class="fa-solid fa-headset text-amber-300"></i>
+          <span>Plataforma de Atención de Fallas</span>
+        </div>
         <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">
           Mesa de Ayuda Centralizada & Soporte Remoto RustDesk
         </h2>
-        <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+        <p class="text-sm text-slate-100 font-medium mt-3 leading-relaxed">
           Estrategia diseñada para centralizar el soporte técnico de las 4 sedes nacionales en Caracas con un equipo
           reducido de 2 profesionales (1 Ingeniero en Sistemas y 1 Técnico en Informática) a costo cero de licencias.
         </p>
@@ -1435,10 +1575,10 @@
             </p>
           </div>
 
-          <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 space-y-2">
+          <div class="p-4 rounded-xl bg-teal-50 border border-teal-200 space-y-2">
             <div class="flex items-center justify-between">
-              <span class="font-bold text-slate-300 uppercase tracking-wide">Prioridad Baja</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono font-bold">24 a 48 horas</span>
+              <span class="font-bold text-teal-800 uppercase tracking-wide">Prioridad Baja</span>
+              <span class="px-2.5 py-0.5 rounded bg-teal-600 text-white font-mono font-bold">24 a 48 horas</span>
             </div>
             <p class="text-slate-300 leading-relaxed">
               Instalación de programas aprobados, configuración de impresoras compartidas, mantenimiento preventivo y
@@ -1518,14 +1658,14 @@
       <!-- Encabezado de la sección -->
       <div class="text-center max-w-3xl mx-auto mb-10">
         <div
-          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-semibold mb-3">
-          <i class="fa-solid fa-brain" aria-hidden="true"></i>
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-xs font-semibold uppercase tracking-widest mb-4">
+          <i class="fa-solid fa-brain text-amber-300" aria-hidden="true"></i>
           <span>COMPETENCIAS HUMANAS Y TÉCNICAS EN SOPORTE TI</span>
         </div>
         <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
           Habilidades Blandas y Técnicas
         </h2>
-        <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+        <p class="text-slate-100 font-medium text-sm mt-2 leading-relaxed">
           La excelencia técnica en FUNDATUR SOCIAL combina la empatía y la comunicación asertiva con el dominio técnico
           riguroso (reemplazo de SSD, ampliación de RAM y solución de fallas críticas) para asegurar la operatividad de
           los equipos.
@@ -1784,6 +1924,53 @@
         </div>
       </div>
 
+      <!-- Estructura tipo Aside / Barra Lateral Amplia para habilidades blandas -->
+      <aside
+        class="mb-12 glass-panel rounded-3xl overflow-hidden border border-teal-500/40 p-6 sm:p-10 flex flex-col lg:flex-row items-center gap-10 shadow-2xl transition group hover:border-amber-400/60 hover:shadow-teal-900/30">
+        <div
+          class="w-full lg:w-5/12 rounded-2xl overflow-hidden border border-[#99E2D8] bg-[#FFFDF4] p-2 flex justify-center group-hover:scale-[1.01] transition duration-500">
+          <img src="assets/habilidades blandas.jpg"
+            alt="Decálogo del Técnico de Soporte: 10 Habilidades Esenciales para el Trato al Usuario"
+            class="w-full h-auto object-contain max-h-[820px] transition duration-500 group-hover:scale-[1.02] rounded-xl shadow-2xl"
+            loading="lazy" />
+        </div>
+        <div class="w-full lg:w-7/12 space-y-5 text-sm text-slate-200">
+          <span
+            class="inline-block px-3.5 py-2 rounded-full bg-[#F4A582] text-[#2C221E] font-black text-xs uppercase tracking-widest shadow">Decálogo
+            del Técnico de Soporte</span>
+          <h4 class="text-white font-black text-xl sm:text-3xl leading-snug">10 Habilidades Esenciales para el Trato al
+            Usuario</h4>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Guía práctica de atención para el equipo de Soporte TI de FUNDATUR SOCIAL y la UNETI: combina empatía,
+            comunicación sin tecnicismos, respeto por la privacidad y transferencia de conocimiento en cada asistencia
+            presencial o remota.
+          </p>
+          <ol
+            class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 text-xs sm:text-sm text-slate-300 pt-4 border-t border-teal-900/80">
+            <li class="flex items-start gap-2"><span class="font-bold text-teal-400">1.</span> Escucha activa y empatía
+              inmediata.</li>
+            <li class="flex items-start gap-2"><span class="font-bold text-amber-300">2.</span> Comunicación clara y sin
+              tecnicismos.</li>
+            <li class="flex items-start gap-2"><span class="font-bold text-teal-400">3.</span> Diagnóstico ágil y
+              estructurado.</li>
+            <li class="flex items-start gap-2"><span class="font-bold text-amber-300">4.</span> Gestión transparente de
+              expectativas.</li>
+            <li class="flex items-start gap-2"><span class="font-bold text-teal-400">5.</span> Respeto por la
+              información y privacidad.</li>
+            <li class="flex items-start gap-2"><span class="font-bold text-amber-300">6.</span> Paciencia pedagógica.
+            </li>
+            <li class="flex items-start gap-2"><span class="font-bold text-teal-400">7.</span> Proactividad y
+              prevención.</li>
+            <li class="flex items-start gap-2"><span class="font-bold text-amber-300">8.</span> Propiedad y seguimiento.
+            </li>
+            <li class="flex items-start gap-2"><span class="font-bold text-teal-400">9.</span> Serenidad bajo presión.
+            </li>
+            <li class="flex items-start gap-2"><span class="font-bold text-amber-300">10.</span> Documentación y
+              transferencia de conocimiento.</li>
+          </ol>
+        </div>
+      </aside>
+
       <!-- Habilidades Técnicas Específicas para Diagnóstico y Reparación -->
       <div class="glass-panel rounded-2xl p-6 sm:p-8 border border-teal-500/30 bg-teal-950/10 mb-10">
         <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
@@ -1886,6 +2073,74 @@
         </div>
       </div>
 
+      <!-- Marcos Teóricos de Habilidades Técnicas y Blandas -->
+      <aside
+        class="mb-4 glass-panel rounded-3xl overflow-hidden border border-teal-500/40 p-6 sm:p-10 flex flex-col lg:flex-row items-center gap-10 shadow-2xl transition group hover:border-amber-400/60 hover:shadow-teal-900/30">
+        <div
+          class="w-full lg:w-5/12 rounded-2xl overflow-hidden border border-[#99E2D8] bg-[#FFFDF4] p-2 flex justify-center group-hover:scale-[1.01] transition duration-500">
+          <img src="assets/marcos-teoricos-habilidades.jpg"
+            alt="Mapa conceptual de Habilidades Técnicas y Blandas: Marcos Teóricos"
+            class="w-full h-auto object-contain max-h-[820px] transition duration-500 group-hover:scale-[1.02] rounded-xl shadow-2xl"
+            loading="lazy" />
+        </div>
+        <div class="w-full lg:w-7/12 space-y-5 text-sm text-slate-200">
+          <span
+            class="inline-block px-3.5 py-2 rounded-full bg-[#F4A582] text-[#2C221E] font-black text-xs uppercase tracking-widest shadow">Fundamentación
+            Teórica</span>
+          <h4 class="text-white font-black text-xl sm:text-3xl leading-snug">Habilidades Técnicas y Blandas: Marcos
+            Teóricos</h4>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            El modelo de atención y formación técnica de FUNDATUR SOCIAL junto a la UNETI se sustenta en seis marcos
+            teóricos complementarios que integran la dimensión emocional, cognitiva, pedagógica y operativa del soporte
+            TI:
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs pt-3 border-t border-teal-900/80">
+            <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1">
+              <h5 class="font-bold text-teal-300">Goleman — Inteligencia Emocional</h5>
+              <p class="text-slate-400 text-[11px] leading-relaxed">
+                Articula 5 pilares: autoconciencia, autorregulación, motivación, empatía y habilidades sociales para
+                gestionar reclamos con serenidad y trato humano.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1">
+              <h5 class="font-bold text-amber-300">Mayer y Salovey — Modelo de Habilidad</h5>
+              <p class="text-slate-400 text-[11px] leading-relaxed">
+                Concibe la inteligencia emocional como la capacidad de percibir, comprender y regular emociones para
+                tomar decisiones acertadas bajo presión.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1">
+              <h5 class="font-bold text-teal-300">Bandura — Autoeficacia</h5>
+              <p class="text-slate-400 text-[11px] leading-relaxed">
+                Confianza en la propia capacidad para resolver fallas complejas y empoderar al usuario en el uso seguro
+                de sus equipos y herramientas digitales.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1">
+              <h5 class="font-bold text-amber-300">Vygotsky — Andamiaje y Aprendizaje Social</h5>
+              <p class="text-slate-400 text-[11px] leading-relaxed">
+                Mediante guía progresiva y lenguaje claro, el técnico acompaña al usuario en su zona de desarrollo
+                próximo hasta lograr autonomía operativa.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1">
+              <h5 class="font-bold text-amber-300">Kolb — Aprendizaje Experiencial</h5>
+              <p class="text-slate-400 text-[11px] leading-relaxed">
+                Ciclo continuo de experiencia concreta, reflexión, conceptualización y práctica que convierte cada
+                incidente resuelto en conocimiento documentado.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1">
+              <h5 class="font-bold text-teal-300">Competencias Técnicas y Soporte</h5>
+              <p class="text-slate-400 text-[11px] leading-relaxed">
+                Integración del saber hacer en hardware, software, redes y seguridad con metodologías de diagnóstico
+                estructurado y mejora continua.
+              </p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
     </section>
 
 
@@ -1894,14 +2149,14 @@
       <!-- Encabezado de la sección -->
       <div class="text-center max-w-3xl mx-auto mb-10">
         <div
-          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-semibold mb-3">
-          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-950/70 border border-teal-700/50 text-teal-200 text-xs font-semibold uppercase tracking-widest mb-4">
+          <i class="fa-solid fa-graduation-cap text-amber-300" aria-hidden="true"></i>
           <span>MÓDULOS Y SESIONES DIDÁCTICAS</span>
         </div>
         <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
           Fases Académicas del Proyecto
         </h2>
-        <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+        <p class="text-slate-100 font-medium text-sm mt-2 leading-relaxed">
           Desarrollo metodológico del diagnóstico tecnológico y plan de modernización del parque informático de
           FUNDATUR SOCIAL.
         </p>
@@ -2328,7 +2583,7 @@
           </a>
 
           <button onclick="window.ui.closeViewer()"
-            class="p-2 rounded-lg bg-slate-800 hover:bg-red-900/50 text-slate-300 hover:text-red-300 text-xs transition"
+            class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-red-300 text-xs transition"
             title="Cerrar">
             <i class="fa-solid fa-xmark text-sm"></i>
           </button>

@@ -195,7 +195,7 @@ export class InventoryUI {
         <tr class="border-b border-slate-800/60 hover:bg-slate-900/60 transition group text-xs">
           <td class="py-3.5 px-4 font-mono font-bold text-sky-300 whitespace-nowrap">
             <div class="flex items-center gap-2">
-              <span class="w-6 h-6 rounded bg-slate-800/90 text-slate-300 flex items-center justify-center text-[10px] font-bold">${item.id.replace('FND-', '')}</span>
+              <span class="w-6 h-6 rounded bg-teal-100 text-teal-800 border border-teal-300 flex items-center justify-center text-[10px] font-bold">${item.id.replace('FND-', '')}</span>
               <span>${item.id}</span>
             </div>
             <span class="text-[10px] text-slate-500 font-normal block pl-8">Cód. ${item.code}</span>

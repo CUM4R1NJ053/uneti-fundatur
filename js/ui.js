@@ -334,11 +334,11 @@ export class UIManager {
         loginBtn.classList.add('bg-slate-800', 'hover:bg-red-950/40', 'text-red-400', 'border-red-900/40');
       } else {
         loginBtn.innerHTML = `
-          <i class="fa-solid fa-shield-halved text-sky-400"></i>
+          <i class="fa-solid fa-shield-halved text-white"></i>
           <span>Acceso Docente / Admin</span>
         `;
-        loginBtn.classList.add('bg-slate-800', 'hover:bg-slate-700', 'text-slate-200');
-        loginBtn.classList.remove('hover:bg-red-950/40', 'text-red-400', 'border-red-900/40');
+        loginBtn.classList.remove('bg-slate-800', 'hover:bg-slate-700', 'text-slate-200', 'hover:bg-red-950/40', 'text-red-400', 'border-red-900/40');
+        loginBtn.classList.add('bg-white/15', 'hover:bg-white/25', 'text-white', 'border-white/25');
       }
     }
 
