@@ -1,79 +1,80 @@
 /* Variables CSS — FUNDATUR SOCIAL: Identidad Turismo Tropical & Océano Profundo */
 
 :root {
-  --uneti-ocean: #00897B;
-  --uneti-deep: #00695C;
-  --uneti-primary: #00BFA5;
-  --uneti-gold: #FFB300;
-  --uneti-sand: #E0F2F1;
-  --uneti-aqua: #00E5FF;
-  --uneti-border: rgba(0, 229, 255, 0.4);
+  --uneti-ocean:    #042638;
+  --uneti-deep:     #021521;
+  --uneti-primary:  #0D9488;
+  --uneti-gold:     #F59E0B;
+  --uneti-sand:     #FDE68A;
+  --uneti-aqua:     #2DD4BF;
+  --uneti-border:   rgba(45, 212, 191, 0.22);
 }
 
-/* ── Fondo: Degradado de Verde Turquesa (#00BFA5) a Azul Agua (#00E5FF) ── */
+/* ── Fondo: Profundo Océano Tropical (sin cuadrícula, con rayos de sol y olas) ── */
 body {
   position: relative;
-  background-color: #00897B;
+  background-color: #021521;
   background-image:
-    radial-gradient(circle at 20% 15%, rgba(0, 229, 255, 0.45) 0%, transparent 55%),
-    radial-gradient(circle at 80% 85%, rgba(0, 191, 165, 0.5) 0%, transparent 60%),
-    linear-gradient(135deg, #00897B 0%, #00BFA5 50%, #00E5FF 100%);
+    /* Rayos de luz solar filtrándose desde la superficie del mar */
+    conic-gradient(from 165deg at 50% -12%, rgba(253, 230, 138, 0.14) 0deg, rgba(45, 212, 191, 0.16) 18deg, transparent 42deg),
+    conic-gradient(from 195deg at 25% -8%, rgba(45, 212, 191, 0.12) 0deg, transparent 30deg),
+    /* Resplandor turquesa de aguas poco profundas arriba */
+    radial-gradient(ellipse 95% 45% at 50% 0%, rgba(13, 148, 136, 0.42) 0%, rgba(14, 116, 144, 0.22) 48%, transparent 80%),
+    /* Corriente marina turquesa intermedia */
+    radial-gradient(ellipse 75% 50% at 85% 45%, rgba(20, 184, 166, 0.16) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 50% at 10% 65%, rgba(6, 182, 212, 0.14) 0%, transparent 70%),
+    /* Gradiente vertical hacia el océano abisal profundo */
+    linear-gradient(180deg, #09495c 0%, #053147 32%, #032133 68%, #02121d 100%);
   background-attachment: fixed;
-  color: #1A202C;
+  color: #F8FAFC;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   min-height: 100vh;
   overflow-x: hidden;
 }
 
-/* Olas marinas sutiles en la parte inferior y superior */
+/* Olas marinas sutiles en la parte inferior y superior (SVG inline, cero cuadrícula) */
 body::before {
   content: '';
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.2;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' fill-opacity='0.4' d='M0,192L60,186.7C120,181,240,171,360,181.3C480,192,600,224,720,224C840,224,960,192,1080,176C1200,160,1320,160,1380,160L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z'/%3E%3C/svg%3E");
+  opacity: 0.22;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320' preserveAspectRatio='none'%3E%3Cpath fill='%232dd4bf' fill-opacity='0.35' d='M0,192L60,186.7C120,181,240,171,360,181.3C480,192,600,224,720,224C840,224,960,192,1080,176C1200,160,1320,160,1380,160L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z'/%3E%3Cpath fill='%230d9488' fill-opacity='0.45' d='M0,256L80,245.3C160,235,320,213,480,218.7C640,224,800,256,960,261.3C1120,267,1280,245,1360,234.7L1440,224L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: bottom center;
   background-size: 100% 240px;
 }
 
-/* ── Paneles glass — Blanco Puro (#FFFFFF) con alto contraste para las fichas ── */
+/* ── Paneles glass — tono océano caribeño ───────────────────────────── */
 .glass-panel {
-  background: #FFFFFF;
+  background: rgba(5, 38, 54, 0.74);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(0, 229, 255, 0.6);
-  box-shadow: 0 14px 35px -8px rgba(0, 77, 64, 0.4);
-  color: #1A202C;
+  border: 1px solid rgba(45, 212, 191, 0.18);
+  box-shadow: 0 12px 32px -10px rgba(1, 14, 22, 0.6);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
-
 .glass-panel:hover {
-  border-color: #00897B;
-  box-shadow: 0 20px 40px -6px rgba(0, 77, 64, 0.6);
+  border-color: rgba(245, 158, 11, 0.38);
+  box-shadow: 0 16px 36px -6px rgba(13, 148, 136, 0.25);
 }
 
 .glass-header {
-  background: rgba(0, 137, 123, 0.95);
+  background: rgba(3, 28, 42, 0.9);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(0, 229, 255, 0.4);
+  border-bottom: 1px solid rgba(45, 212, 191, 0.22);
 }
 
 /* ── Resplandor dorado en hover ─────────────────────────────────────── */
 .tech-glow {
   position: relative;
 }
-
 .tech-glow::after {
   content: '';
   position: absolute;
-  top: -2px;
-  left: -2px;
-  right: -2px;
-  bottom: -px;
+  top: -2px; left: -2px; right: -2px; bottom: -px;
   background: linear-gradient(45deg, #0d9488, #2dd4bf, #f59e0b, #fbbf24);
   border-radius: inherit;
   z-index: -1;
@@ -81,46 +82,25 @@ body::before {
   transition: opacity 0.3s ease;
   filter: blur(7px);
 }
-
 .tech-glow:hover::after {
   opacity: 0.65;
 }
 
 /* ── Scrollbars ─────────────────────────────────────────────────────── */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #021521;
-}
-
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #021521; }
 ::-webkit-scrollbar-thumb {
   background: #09495c;
   border-radius: 4px;
-  border: 1px solid rgba(45, 212, 191, 0.25);
+  border: 1px solid rgba(45,212,191,0.25);
 }
-
-::-webkit-scrollbar-thumb:hover {
-  background: #0D9488;
-}
+::-webkit-scrollbar-thumb:hover { background: #0D9488; }
 
 /* ── Animaciones ────────────────────────────────────────────────────── */
 @keyframes pulse-subtle {
-
-  0%,
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  50% {
-    opacity: 0.6;
-    transform: scale(1.15);
-  }
+  0%, 100% { opacity: 1;   transform: scale(1);    }
+  50%       { opacity: 0.6; transform: scale(1.15); }
 }
-
 .pulse-dot {
   animation: pulse-subtle 2.5s infinite ease-in-out;
 }
@@ -134,93 +114,46 @@ body::before {
   background: #000;
   border-radius: 0.75rem;
   overflow: hidden;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
 }
-
 .drive-embed-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 100%; border: 0;
 }
-
 .drive-doc-container {
-  position: relative;
-  width: 100%;
-  height: 72vh;
-  background: #1E293B;
-  border-radius: 0.75rem;
-  overflow: hidden;
+  position: relative; width: 100%; height: 72vh;
+  background: #1E293B; border-radius: 0.75rem; overflow: hidden;
 }
-
 .drive-doc-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 100%; border: 0;
 }
 
 /* ── Acordeón ───────────────────────────────────────────────────────── */
-details summary::-webkit-details-marker {
-  display: none;
-}
-
-details[open] summary .accordion-chevron {
-  transform: rotate(180deg);
-}
+details summary::-webkit-details-marker { display: none; }
+details[open] summary .accordion-chevron { transform: rotate(180deg); }
 
 /* ── Modales ────────────────────────────────────────────────────────── */
-.modal-backdrop {
-  opacity: 0;
-  transition: opacity 0.25s ease-out;
-}
-
-.modal-backdrop.active {
-  opacity: 1;
-}
-
+.modal-backdrop { opacity: 0; transition: opacity 0.25s ease-out; }
+.modal-backdrop.active { opacity: 1; }
 .modal-container {
   transform: scale(0.95);
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
-
-.modal-backdrop.active .modal-container {
-  transform: scale(1);
-}
+.modal-backdrop.active .modal-container { transform: scale(1); }
 
 /* ── Toast ──────────────────────────────────────────────────────────── */
 .toast-item {
   transform: translateX(120%);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
 }
-
-.toast-item.show {
-  transform: translateX(0);
-}
+.toast-item.show { transform: translateX(0); }
 
 /* ── Impresión ──────────────────────────────────────────────────────── */
 @media print {
-  body {
-    background: #FFF !important;
-    color: #000 !important;
-  }
-
-  body::before {
-    display: none !important;
-  }
-
-  .no-print,
-  header,
-  footer,
-  #admin-bar,
-  .action-btn {
-    display: none !important;
-  }
-
+  body { background: #FFF !important; color: #000 !important; }
+  body::before { display: none !important; }
+  .no-print, header, footer, #admin-bar, .action-btn { display: none !important; }
   .glass-panel {
     border: 1px solid #CBD5E1 !important;
     box-shadow: none !important;
@@ -238,7 +171,6 @@ details[open] summary .accordion-chevron {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-
 .line-clamp-3 {
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -248,48 +180,46 @@ details[open] summary .accordion-chevron {
 
 /* ── MEJORAS UX MÓVIL ── */
 @media (max-width: 640px) {
-
   .paquete-card,
   .zona-card,
   [data-destino] {
     margin-bottom: 0.75rem;
   }
-
+  
   button[role='button'],
   summary {
     min-height: 44px;
     min-width: 44px;
     font-size: 1rem;
   }
-
+  
   input,
   select,
   textarea {
     font-size: 1rem;
   }
-
+  
   #cotizador-form,
   #modal-reserva .grid {
     grid-template-columns: 1fr;
   }
-
+  
   .btn-reservar[data-reservar] {
     min-height: 44px;
   }
-
+  
   @keyframes fadeInDetails {
     from {
       opacity: 0;
       transform: translateY(4px);
     }
-
     to {
       opacity: 1;
       transform: translateY(0);
     }
   }
-
-  details>div {
+  
+  details > div {
     animation: fadeInDetails 0.2s ease-out forwards;
   }
 }
