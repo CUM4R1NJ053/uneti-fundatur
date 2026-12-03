@@ -363,7 +363,7 @@ footer .glass-panel .text-amber-400 {
 }
 
 .glass-panel .text-amber-200 {
-  color: #B45309 !important;
+  color: #ffc37f !important;
 }
 
 .glass-panel .text-emerald-200 {
@@ -376,32 +376,41 @@ footer .glass-panel .text-amber-400 {
   color: #0F766E !important;
 }
 
-.glass-panel .relative > .absolute.bottom-3,
-.glass-panel .relative > .absolute.bottom-3 h4 {
+.glass-panel .relative>.absolute.bottom-3,
+.glass-panel .relative>.absolute.bottom-3 h4 {
   color: #FFFFFF !important;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
 }
 
-.glass-panel .relative > .absolute.bottom-3 .text-teal-300 {
+.glass-panel .relative>.absolute.bottom-3 .text-teal-300 {
   color: #5EEAD4 !important;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
 }
 
-.glass-panel .relative > .absolute.bottom-3 .text-amber-300 {
+.glass-panel .relative>.absolute.bottom-3 .text-amber-300 {
   color: #F4A582 !important;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
 }
 
 /* ── Animación llamativa para botones CTA principales ── */
 @keyframes cta-shine {
-  0% { transform: translateX(-140%) skewX(-20deg); }
-  35%, 100% { transform: translateX(220%) skewX(-20deg); }
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+
+  35%,
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
 }
 
 @keyframes cta-glow {
-  0%, 100% {
+
+  0%,
+  100% {
     box-shadow: 0 6px 18px rgba(244, 165, 130, 0.45), 0 0 0 0 rgba(244, 165, 130, 0.45);
   }
+
   50% {
     box-shadow: 0 10px 26px rgba(244, 165, 130, 0.65), 0 0 0 6px rgba(244, 165, 130, 0);
   }
