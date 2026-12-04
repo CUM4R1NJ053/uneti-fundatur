@@ -4,13 +4,13 @@ document.addEventListener('DOMContentLoaded', function() {
   const resultado = document.getElementById('cotizador-resultado');
   const btnVoucher = document.getElementById('btn-voucher');
 
-  // Datos de los 4 paquetes: { morrocoy-basico, margarita-familiar, merida-aventura, canaima-especial }
+  // Datos de los 4 paquetes: { 'caracas-avila', 'maracay-pittier', 'maracaibo-lago', 'puerto-la-cruz-costa' }
   // Precios base por persona (temporada normal)
   const preciosBase = {
-    morrocoy-basico: 45,
-    margarita-familiar: 160 / 4, // 40 por persona (promedio para 4x3)
-    merida-aventura: 185,
-    canaima-especial: 200
+    'caracas-avila': 45,
+    'maracay-pittier': 85,
+    'maracaibo-lago': 115,
+    'puerto-la-cruz-costa': 145
   };
 
   // Multiplicadores por temporada
@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const contenido = `COTIZACIÓN FUNDATUR SOCIAL
 =====================================
 
-Paquete: Morrocoy - Basico
+Paquete: ${paqueteSelect.options[paqueteSelect.selectedIndex]?.text || paqueteSelect.value}
 Personas: 1
 Temporada: Normal
 Beneficiario: Ninguno
